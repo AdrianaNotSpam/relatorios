@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png" />
 <link rel="shortcut icon" type="image/png" href="assets/favicon.png" />
 <link rel="apple-touch-icon" href="assets/favicon.png" />
-<title>C.P.C. JÚNIOR · Performance Email Marketing · outubro 2026</title>
+<title>C.P.C. JÚNIOR · Performance Email Marketing · novembro 2026</title>
 <!--
   Template canónico de relatório mensal notspam.studio.
   Base no template V3 (folha branca sobre fundo verde).
@@ -1252,6 +1252,15 @@
     .hero .hero-sub{font-size:clamp(24px,7vw,44px)!important;overflow-wrap:anywhere}
   }
   /* /mobile-fix */
+  /* chart-help */
+  .chart-card{position:relative}
+  .chart-help{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:6px;padding:0;border-radius:6px;border:none;background:rgba(13,13,13,0.06);color:rgba(13,13,13,0.6);cursor:help;vertical-align:-5px;position:relative;z-index:3;transition:background .15s ease,color .15s ease}
+  .chart-explain{position:absolute;inset:0;z-index:2;border-radius:inherit;background:rgba(13,13,13,0.86);color:#fff;padding:28px 20px 20px;display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+  .chart-explain p{margin:0;font-size:13.5px;line-height:1.55}
+  .chart-explain .ce-title{font-family:var(--font-display-sans,sans-serif);font-weight:600;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;opacity:.7}
+  @media (hover:hover){.chart-card:has(.chart-help:hover) .chart-explain{opacity:1}}
+  @media (hover:hover){.chart-card:has(.chart-help:hover) .chart-help{background:#fff;color:#0d0d0d}}
+  /* /chart-help */
 </style>
 </head>
 <body class="bg-bege">
@@ -1267,7 +1276,8 @@
         </a>
         <nav class="hero-month-switcher" aria-label="Selecionar mês do relatório">
           <span class="label">Mês</span>
-          <button type="button" class="hero-month active" data-month="out-2026" aria-current="true" aria-label="Outubro 2026">10/26</button>
+          <button type="button" class="hero-month active" data-month="nov-2026" aria-current="true" aria-label="Novembro 2026">11/26</button>
+          <button type="button" class="hero-month" data-month="out-2026" aria-current="false" aria-label="Outubro 2026">10/26</button>
           <button type="button" class="hero-month" data-month="set-2026" aria-current="false" aria-label="Setembro 2026">09/26</button>
           <button type="button" class="hero-month" data-month="ago-2026" aria-current="false" aria-label="Agosto 2026">08/26</button>
           <button type="button" class="hero-month" data-month="jul-2026" aria-current="false" aria-label="Julho 2026">07/26</button>
@@ -1277,7 +1287,20 @@
         </nav>
       </div>
 
-      <div class="hero-title-block" data-month-block="out-2026">
+      <div class="hero-title-block" data-month-block="nov-2026">
+        <p class="eyebrow hero-eyebrow"><span class="star">&#10022;</span> Performance Email Marketing</p>
+        <h1>Relatório <span class="hero-dot" aria-hidden="true"></span> <span class="hero-date">novembro 2026</span></h1>
+        <p class="hero-sub"><em>C.P.C. JÚNIOR</em></p>
+
+        <div class="hero-pills">
+          <span class="pill"><strong>4</strong>&nbsp;campanhas</span>
+          <span class="pill"><strong>7</strong>&nbsp;flows ativos</span>
+          <span class="pill"><strong>3.644</strong>&nbsp;subscritores</span>
+          <span class="pill"><strong>14.605</strong>&nbsp;envios</span>
+        </div>
+      </div>
+
+      <div class="hero-title-block" data-month-block="out-2026" hidden>
         <p class="eyebrow hero-eyebrow"><span class="star">&#10022;</span> Performance Email Marketing</p>
         <h1>Relatório <span class="hero-dot" aria-hidden="true"></span> <span class="hero-date">outubro 2026</span></h1>
         <p class="hero-sub"><em>C.P.C. JÚNIOR</em></p>
@@ -1372,7 +1395,152 @@
 
   <main class="body" id="conteudo">
     <div class="body-inner">
-      <div data-month-block="out-2026">
+      <div data-month-block="nov-2026">
+        <div class="section-head">
+          <p class="eyebrow">O mês em números</p>
+        </div>
+
+        <div class="kpis stagger" role="list">
+          <article class="kpi k-verde" role="listitem"><p class="eyebrow label">Entregues</p><div class="value">99,97%</div><p class="delta">Taxa de entrega das campanhas</p></article>
+<article class="kpi k-lilas" role="listitem"><p class="eyebrow label">Crescimento da base</p><div class="value"> -14</div><p class="delta">3.644 subscritores</p></article>
+<article class="kpi k-azul" role="listitem"><p class="eyebrow label">Aberturas</p><div class="value">33,74%</div><p class="delta">Média das campanhas</p></article>
+<article class="kpi k-preto" role="listitem"><p class="eyebrow label">Cliques</p><div class="value">0,17%</div><p class="delta">Média das campanhas</p></article>
+<article class="kpi k-laranja" role="listitem"><p class="eyebrow label">Conversões</p><div class="value">23</div><p class="delta">0,16% de quem recebeu as 4 campanhas com CTA</p></article>
+        </div>
+
+        <div class="section-head">
+          <p class="eyebrow">O que dizem os números</p>
+        </div>
+        <div class="analise">
+          <p>Novembro converteu menos do que outubro, <span class="ic">23 cliques para o WhatsApp</span> contra 38, e a diferença está no que cada mês tinha para oferecer. Em outubro, o kit da Semana do Sorriso fez sozinho 31 conversões. Em novembro, três dos quatro emails eram de conteúdo com convite à marcação, e ficaram entre 2 e 5 cliques cada.</p>
+<p>O escovódromo solidário (26 nov.) foi o que mais converteu: <span class="ic">14 dos 15 cliques</span> foram para o WhatsApp, para reservar ou oferecer a aula. Abriu a 27,57% e puxou a média do mês para baixo. Novembro é sempre um mês atípico: saiu na véspera da Black Friday, a semana do ano em que as caixas de correio recebem mais emails, e era um email de notoriedade, que já abre menos. É o mesmo padrão de outubro e de fevereiro: quando há uma coisa concreta para reservar, quem abre age.</p>
+<p>A terapia miofuncional (12 nov.) teve a melhor abertura do mês, <span class="ic">39,41%</span>, com uma cena que os pais reconhecem ao jantar. O Dia do Pijama (19 nov.) abriu a 37,88%, acima dos 34,32% do mesmo dia em 2025. O caso clínico da M. (5 nov.) ficou nos <span class="ic">30,10%</span>, a abertura mais baixa deste formato em 2026: diferente do habitual, o assunto falava do tratamento e não do que se via na criança.</p>
+<p>A base fechou nos <span class="ic">3.644 subscritores</span>, menos 14 do que em outubro. Entraram 10 contactos novos, houve 22 cancelamentos e 5 endereços deixaram de ser válidos. A lista continua sem uma fonte de entrada regular.</p>
+        </div>
+
+        <div class="section-head">
+          <p class="eyebrow">Destaques do mês</p>
+        </div>
+        <div class="destaques stagger">
+          <article class="destaque"><div class="badge b-verde" aria-hidden="true">&#9733;</div><div class="body-d"><h3>14 famílias a reservar o escovódromo</h3><p class="sub">O escovódromo solidário (26 nov.) levou 14 famílias ao WhatsApp, mais de metade das conversões do mês, com a abertura mais baixa do mês.</p></div></article>
+<article class="destaque"><div class="badge b-verde" aria-hidden="true">&#10022;</div><div class="body-d"><h3>Um sinal visto à mesa abriu mais</h3><p class="sub">O email da terapia miofuncional (12 nov.) teve a melhor abertura do mês (39,41%), com um sinal que os pais veem à mesa.</p></div></article>
+<article class="destaque"><div class="badge b-amarelo" aria-hidden="true">&#9873;</div><div class="body-d"><h3>O caso clínico abriu menos</h3><p class="sub">O caso clínico (5 nov.) abriu a 30,10%, o mais baixo do formato em 2026. O assunto anunciava o tratamento em vez do sintoma.</p></div></article>
+        </div>
+
+        <div class="section-head">
+          <p class="eyebrow">Detalhe</p>
+        </div>
+
+        <details class="toggle" open>
+          <summary>
+            <span class="summary-left">
+              <span class="summary-eyebrow eyebrow">01</span>
+              <span class="summary-title">Evolução mensal</span>
+            </span>
+            <span class="summary-right">
+              <span class="count-pill">11 meses</span>
+              <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+            </span>
+          </summary>
+          <div class="toggle-body">
+            <div class="table-wrap">
+              <table class="t" aria-label="Evolução mensal">
+                <thead><tr><th>Mês</th><th>Envios</th><th>Campanhas</th><th>Entregabilidade</th><th>Open Rate</th><th>Click Rate</th><th>Unsubscribe</th><th>Subscritores</th><th>Crescim.</th><th>Conversões</th></tr></thead>
+                <tbody><tr><td class="col-mes">jan. 2026</td><td>12 072</td><td>4</td><td>99,95%</td><td class="c-good">40,66%</td><td class="c-bad">0,17%</td><td class="c-bad">0,34%</td><td>3 012</td><td class="c-good">+0,43%</td><td>14</td></tr>
+<tr><td class="col-mes">fev. 2026</td><td>12 096</td><td>4</td><td>99,97%</td><td class="c-good">38,01%</td><td class="c-good">1,18%</td><td class="c-bad">0,35%</td><td>3 018</td><td class="c-good">+0,20%</td><td>126</td></tr>
+<tr><td class="col-mes">mar. 2026</td><td>9 085</td><td>3</td><td>99,96%</td><td>36,19%</td><td class="c-good">0,63%</td><td class="c-bad">0,40%</td><td>3 037</td><td class="c-good">+0,63%</td><td>24</td></tr>
+<tr><td class="col-mes">abr. 2026</td><td>15 486</td><td>5</td><td>99,97%</td><td class="c-good">38,59%</td><td>0,53%</td><td>0,33%</td><td>3 098</td><td class="c-good">+2,01%</td><td>41</td></tr>
+<tr><td class="col-mes">mai. 2026</td><td>15 512</td><td>5</td><td>100,00%</td><td class="c-warn">35,68%</td><td class="c-bad">0,12%</td><td>0,19%</td><td>3 161</td><td class="c-good">+2,03%</td><td>15</td></tr>
+<tr><td class="col-mes">jun. 2026</td><td>15.727</td><td>5</td><td>100,00%</td><td class="c-bad">34,11%</td><td>0,56%</td><td>0,14%</td><td>3.173</td><td class="c-good">+0,38%</td><td>7</td></tr>
+<tr><td class="col-mes">jul. 2026</td><td>18.014</td><td>5</td><td>100,00%</td><td class="c-warn">35,81%</td><td class="c-bad">0,11%</td><td class="c-good">0,12%</td><td>3.685</td><td class="c-good">+16,14%</td><td>18</td></tr>
+<tr><td class="col-mes">ago. 2026</td><td>18.469</td><td>5</td><td>99,97%</td><td class="c-warn">34,52%</td><td class="c-warn">0,41%</td><td class="c-good">0,11%</td><td>3.682</td><td class="c-bad">-0,08%</td><td>28</td></tr>
+<tr><td class="col-mes">set. 2026</td><td>14.667</td><td>4</td><td>99,83%</td><td>37,57%</td><td class="c-good">2,28%</td><td class="c-good">0,11%</td><td>3.698</td><td class="c-good">+0,43%</td><td>11</td></tr>
+<tr><td class="col-mes">out. 2026</td><td>18.455</td><td>5</td><td>99,84%</td><td class="c-bad">33,43%</td><td class="c-warn">0,26%</td><td>0,14%</td><td>3.658</td><td class="c-bad">-1,08%</td><td>38</td></tr>
+<tr class="is-current"><td class="col-mes">nov. 2026</td><td>14.605</td><td>4</td><td>99,97%</td><td class="c-bad">33,74%</td><td class="c-bad">0,17%</td><td>0,14%</td><td>3.644</td><td class="c-bad">-0,38%</td><td>23</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="toggle">
+          <summary>
+            <span class="summary-left">
+              <span class="summary-eyebrow eyebrow">02</span>
+              <span class="summary-title">Campanhas</span>
+            </span>
+            <span class="summary-right">
+              <span class="count-pill">4 campanhas - novembro 2026</span>
+              <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+            </span>
+          </summary>
+          <div class="toggle-body">
+            <div class="table-wrap">
+              <table class="t" aria-label="Campanhas de novembro 2026">
+                <thead><tr><th>Campanha</th><th>Subject Line</th><th>Data</th><th>Envios</th><th>Entregabilidade</th><th>OR</th><th>CR</th><th>Unsubscribe</th><th>Spam</th><th>Conversões</th><th>Status</th><th>Nota</th></tr></thead>
+                <tbody><tr><td class="l">-</td><td class="subject">Uma prenda que não acaba numa gaveta 🎁</td><td>26 nov.</td><td>3.645</td><td>100,00%</td><td class="c-bad">27,57%</td><td>0,41%</td><td class="c-good">0,06%</td><td>n/a</td><td>14</td><td><span class="status st-bom">&#10003; Bom</span></td><td class="note">Escovódromo solidário apresentado como prenda, com reversão total para A Casa do Caminho. Abriu a 27,57%, a segunda abertura mais baixa de 2026: saiu na véspera da Black Friday, a semana do ano com mais emails nas caixas de correio, e era um email de notoriedade. Teve 14 cliques para o WhatsApp em 15 cliques únicos, mais de metade das conversões do mês. Quem abriu foi reservar.</td></tr>
+<tr><td class="l">-</td><td class="subject">"Mãe, há um monstro debaixo da cama!"</td><td>19 nov.</td><td>3.648</td><td>100,00%</td><td>37,88%</td><td class="c-bad">0,05%</td><td>0,16%</td><td>n/a</td><td>2</td><td><span class="status st-reg">&#8594; Regular</span></td><td class="note">Dia do Pijama pelo lado dos medos da noite, com uma cena em vez de uma lista. Abriu a 37,88%, acima dos 34,32% do mesmo dia em 2025, que tinha a lista de sinais de sono. Teve só 2 cliques para o WhatsApp: a psicologia continua a abrir mais do que converte.</td></tr>
+<tr><td class="l">-</td><td class="subject">Ao jantar, a língua espreita entre os dentes?</td><td>12 nov.</td><td>3.651</td><td>100,00%</td><td>39,41%</td><td class="c-warn">0,14%</td><td>0,16%</td><td>n/a</td><td>5</td><td><span class="status st-bom">&#10003; Bom</span></td><td class="note">Dia Nacional do Terapeuta da Fala, focado em funções orais e com um sinal que os pais veem à mesa. Melhor abertura do mês (39,41%) e 5 cliques para o WhatsApp. Ficou abaixo dos 44,77% de 2025, mas esse email falava de linguagem, que a clínica já não faz.</td></tr>
+<tr><td class="l">-</td><td class="subject">Porque é que a M. precisou de dois tratamentos?</td><td>05 nov.</td><td>3.661</td><td>100,00%</td><td class="c-bad">30,10%</td><td class="c-bad">0,08%</td><td class="c-bad">0,19%</td><td>n/a</td><td>2</td><td><span class="status st-warn">&#8593; A Melhorar</span></td><td class="note">Caso clínico de aparelho com terapia miofuncional. Abriu a 30,10%, o caso clínico mais baixo de 2026, ao nível do caso do F. em junho (30,12%). O assunto anunciava o tratamento (“dois tratamentos”) e não o que se via na criança, que é o que faz abrir este formato. Teve 2 cliques e 7 unsubscribes (0,19%), o valor mais alto do mês.</td></tr>
+<tr class="row-total"><td class="l" colspan="3">TOTAL NOVEMBRO, 4 campanhas</td><td>14.605</td><td>99,97%</td><td>33,74%</td><td>0,17%</td><td>0,14%</td><td>n/a</td><td>23</td><td><span class="status st-reg">&#8594; Regular</span></td><td class="note">4 campanhas, 14.605 envios. A abertura sobe ligeiramente para 33,74% (33,43% em outubro), mesmo com o escovódromo nos 27,57%: novembro é um mês atípico, com a Black Friday a encher as caixas de correio na última semana. As conversões descem para 23 cliques para o WhatsApp (38 em outubro): outubro teve o kit da Semana do Sorriso e novembro só teve um email com algo concreto para reservar, que fez 14. Os 5 hard bounces dão 99,97% de entregabilidade; a Kit não os atribui a campanhas, por isso cada linha aparece a 100%.</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+        <details class="toggle">
+          <summary>
+            <span class="summary-left">
+              <span class="summary-eyebrow eyebrow">03</span>
+              <span class="summary-title">Automatismos &#183; visão geral</span>
+            </span>
+            <span class="summary-right">
+              <span class="count-pill">cumulativo Kit</span>
+              <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+            </span>
+          </summary>
+          <div class="toggle-body">
+            <div class="table-wrap">
+              <table class="t" aria-label="Visão geral dos flows">
+                <thead><tr><th>Métrica</th><th>Outubro</th><th>Novembro</th><th>Variação</th><th>Status</th><th>Benchmark</th><th>Nota</th></tr></thead>
+                <tbody><tr><td class="l">Total Recipientes</td><td>1 548</td><td>1 558</td><td class="c-good">+10</td><td><span class="status st-reg">&#8212; Neutro</span></td><td>&#8212;</td><td class="note">Pessoas únicas que entraram nos 7 flows (todos os estados). 10 entradas novas em novembro, contra 13 em outubro: nenhuma campanha do mês levou a um recurso descarregável, os CTAs eram de marcação ou de reserva por WhatsApp.</td></tr>
+<tr><td class="l">Open Rate</td><td>53,68%</td><td>53,68%</td><td>0,00 pp</td><td><span class="status st-good">&#10003; Excelente</span></td><td>&#8805;40%</td><td class="note">Média ponderada pelos envios de cada flow (recipientes vezes emails publicados, cerca de 5.131). Igual a outubro: com 10 entradas, as taxas cumulativas não se mexem.</td></tr>
+<tr><td class="l">Click Rate</td><td>20,45%</td><td>20,42%</td><td class="c-bad">-0,03 pp</td><td><span class="status st-good">&#10003; Excelente</span></td><td>&#8805;3%</td><td class="note">Média ponderada pelos envios (cerca de 5.131). Estável. Os três recursos de entrega imediata (Mapa da Escovagem, Livro de Atividades e Ebook Lanches) continuam entre 63% e 77% de clique e puxam a média.</td></tr>
+<tr><td class="l">Unsubscribe Rate</td><td>3,73%</td><td>3,70%</td><td class="c-good">-0,03 pp</td><td><span class="status st-warn">&#8593; A Melhorar</span></td><td>&lt;1%</td><td class="note">190 unsubs cumulativos, os mesmos de outubro: nenhum cancelamento novo nos flows em novembro. A taxa desce ligeiramente porque os envios cresceram. Cumulativo de todos os flows.</td></tr>
+<tr><td class="l">Entregabilidade</td><td>&#8212;</td><td>&#8212;</td><td>&#8212;</td><td><span class="status st-reg">&#8212; Neutro</span></td><td>&#8805;98%</td><td class="note">Kit não reporta entregabilidade por flow</td></tr>
+<tr><td class="l">Spam Rate</td><td>&#8212;</td><td>&#8212;</td><td>&#8212;</td><td><span class="status st-reg">&#8212; Neutro</span></td><td>&lt;0,1%</td><td class="note">Kit não reporta spam</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="toggle">
+          <summary>
+            <span class="summary-left">
+              <span class="summary-eyebrow eyebrow">04</span>
+              <span class="summary-title">Performance por flow</span>
+            </span>
+            <span class="summary-right">
+              <span class="count-pill">7 flows &#183; cumulativo Kit</span>
+              <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+            </span>
+          </summary>
+          <div class="toggle-body">
+            <div class="table-wrap">
+              <table class="t" aria-label="Performance por flow">
+                <thead><tr><th>Flow</th><th>Recipientes</th><th>Envios</th><th>Open Rate</th><th>Click Rate</th><th>Unsubscribe</th><th>vs outubro</th><th>Status</th><th>Notas</th></tr></thead>
+                <tbody><tr><td class="l">Ebook Ansiedade Primeira Consulta</td><td>165</td><td>825</td><td>56,00%</td><td>16,19%</td><td>2,42%</td><td class="c-bad">-0,03 pp</td><td><span class="status st-reg">&#8594; Regular</span></td><td class="note">5 emails. 3 entradas em novembro e nenhum unsub novo (20 cumulativos). Abertura nos 56% e clique nos 16%, praticamente iguais a outubro. O ebook continua fora das campanhas.</td></tr>
+<tr><td class="l">Mapa da Escovagem</td><td>95</td><td>95</td><td>82,52%</td><td>70,87%</td><td>1,05%</td><td class="c-good">+0,17 pp</td><td><span class="status st-good">&#10003; Excelente</span></td><td class="note">1 email (entrega do mapa). 1 entrada em novembro, sem promoção em campanha. Abertura e clique continuam os mais altos dos flows.</td></tr>
+<tr><td class="l">Mapa Dentes Definitivos</td><td>3</td><td>12</td><td>50,00%</td><td>8,33%</td><td>8,33%</td><td>0,00 pp</td><td><span class="status st-warn">&#8593; A Melhorar</span></td><td class="note">4 emails. Sexto mês seguido sem entradas. Amostra pequena demais para conclusões; o recurso nunca foi usado em campanha.</td></tr>
+<tr><td class="l">Mapa Nascimento dos Dentes Leite</td><td>931</td><td>3.724</td><td>50,43%</td><td>17,99%</td><td>3,84%</td><td class="c-good">+0,03 pp</td><td><span class="status st-warn">&#8593; A Melhorar</span></td><td class="note">Maior volume dos flows. 2 entradas em novembro e nenhum unsub novo (143 cumulativos). Taxas iguais às de outubro: clique forte no 1.º email e quebra acentuada a partir do 2.º.</td></tr>
+<tr><td class="l">Tratamento de Cáries</td><td>111</td><td>222</td><td>63,84%</td><td>5,90%</td><td>10,36%</td><td class="c-bad">-1,09 pp</td><td><span class="status st-warn">&#8593; A Melhorar</span></td><td class="note">2 emails. 4 entradas em novembro, o flow com mais entradas do mês, e nenhum unsub novo. A abertura desce para 63,84% (64,93% em outubro), sinal de que as entradas novas abriram menos. Os 23 unsubs cumulativos (10,36%) continuam a ser o sinal mais forte de quebra de expectativa entre os flows.</td></tr>
+<tr><td class="l">Livro de Atividades</td><td>25</td><td>25</td><td>80,00%</td><td>76,67%</td><td>4,00%</td><td>0,00 pp</td><td><span class="status st-good">&#10003; Excelente</span></td><td class="note">1 email (entrega do livro). Sem entradas em novembro. Taxas iguais às de outubro.</td></tr>
+<tr><td class="l">Ebook Lanches Saudáveis</td><td>228</td><td>228</td><td>73,75%</td><td>62,92%</td><td>0,44%</td><td>0,00 pp</td><td><span class="status st-good">&#10003; Excelente</span></td><td class="note">1 email (entrega do ebook). Sem entradas em novembro. Taxas estáveis (73,75% de abertura e 62,92% de clique na entrega), sem unsubs novos.</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div data-month-block="out-2026" hidden>
         <div class="section-head">
           <p class="eyebrow">O mês em números</p>
         </div>
