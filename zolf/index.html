@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="assets/favicon.png" />
 <link rel="shortcut icon" type="image/png" href="assets/favicon.png" />
 <link rel="apple-touch-icon" href="assets/favicon.png" />
-<title>ZOLF · Performance Email Marketing · outubro 2026</title>
+<title>ZOLF · Performance Email Marketing · novembro 2026</title>
 <!--
   Relatório mensal cumulativo ZOLF · Março + Abril 2026.
   Base no template V3 (folha branca sobre fundo bege).
@@ -322,6 +322,15 @@
     .kpi,.destaque,.analise,.toggle,.legenda-card{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
     @page{margin:12mm 10mm}
   }
+  /* chart-help */
+  .chart-card{position:relative}
+  .chart-help{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:6px;padding:0;border-radius:6px;border:none;background:rgba(13,13,13,0.06);color:rgba(13,13,13,0.6);cursor:help;vertical-align:-5px;position:relative;z-index:3;transition:background .15s ease,color .15s ease}
+  .chart-explain{position:absolute;inset:0;z-index:2;border-radius:inherit;background:rgba(13,13,13,0.86);color:#fff;padding:28px 20px 20px;display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+  .chart-explain p{margin:0;font-size:13.5px;line-height:1.55}
+  .chart-explain .ce-title{font-family:var(--font-display-sans,sans-serif);font-weight:600;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;opacity:.7}
+  @media (hover:hover){.chart-card:has(.chart-help:hover) .chart-explain{opacity:1}}
+  @media (hover:hover){.chart-card:has(.chart-help:hover) .chart-help{background:#fff;color:#0d0d0d}}
+  /* /chart-help */
   /* mobile-fix */
   .chart-card svg .pt{cursor:pointer}
   .chart-card svg .pt.on .tip{opacity:1}
@@ -342,15 +351,6 @@
     .hero .hero-sub{font-size:clamp(24px,7vw,44px)!important;overflow-wrap:anywhere}
   }
   /* /mobile-fix */
-  /* chart-help */
-  .chart-card{position:relative}
-  .chart-help{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:6px;padding:0;border-radius:6px;border:none;background:rgba(13,13,13,0.06);color:rgba(13,13,13,0.6);cursor:help;vertical-align:-5px;position:relative;z-index:3;transition:background .15s ease,color .15s ease}
-  .chart-explain{position:absolute;inset:0;z-index:2;border-radius:inherit;background:rgba(13,13,13,0.86);color:#fff;padding:28px 20px 20px;display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0;pointer-events:none;transition:opacity .2s ease}
-  .chart-explain p{margin:0;font-size:13.5px;line-height:1.55}
-  .chart-explain .ce-title{font-family:var(--font-display-sans,sans-serif);font-weight:600;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;opacity:.7}
-  @media (hover:hover){.chart-card:has(.chart-help:hover) .chart-explain{opacity:1}}
-  @media (hover:hover){.chart-card:has(.chart-help:hover) .chart-help{background:#fff;color:#0d0d0d}}
-  /* /chart-help */
 </style>
 </head>
 <body>
@@ -368,7 +368,8 @@
         </a>
         <nav class="hero-month-switcher" aria-label="Selecionar mês do relatório">
           <span class="label">Mês</span>
-          <button type="button" class="hero-month active" data-month="out-2026" aria-current="true" aria-label="Outubro 2026">10/26</button>
+          <button type="button" class="hero-month active" data-month="nov-2026" aria-current="true" aria-label="Novembro 2026">11/26</button>
+          <button type="button" class="hero-month" data-month="out-2026" aria-current="false" aria-label="Outubro 2026">10/26</button>
           <button type="button" class="hero-month" data-month="set-2026" aria-current="false" aria-label="Setembro 2026">09/26</button>
           <button type="button" class="hero-month" data-month="ago-2026" aria-current="false" aria-label="Agosto 2026">08/26</button>
           <button type="button" class="hero-month" data-month="jul-2026" aria-current="false" aria-label="Julho 2026">07/26</button>
@@ -381,7 +382,20 @@
 
       <!-- HERO TITLE · ABRIL -->
       <!-- HERO TITLE · MAIO -->
-      <div class="hero-title-block" data-month-block="out-2026">
+      <div class="hero-title-block" data-month-block="nov-2026">
+        <p class="eyebrow hero-eyebrow"><span class="star">✦</span> Performance Email Marketing</p>
+        <h1>Relatório <span class="hero-dot" aria-hidden="true"></span> <span class="hero-date">novembro 2026</span></h1>
+        <p class="hero-sub"><em>ZOLF</em></p>
+
+        <div class="hero-pills">
+          <span class="pill"><strong>11</strong>&nbsp;campanhas</span>
+          <span class="pill"><strong>6</strong>&nbsp;flows ativos</span>
+          <span class="pill"><strong>6.239</strong>&nbsp;subscritores</span>
+          <span class="pill"><strong>63.223</strong>&nbsp;envios</span>
+        </div>
+      </div>
+
+      <div class="hero-title-block" data-month-block="out-2026" hidden>
         <p class="eyebrow hero-eyebrow"><span class="star">✦</span> Performance Email Marketing</p>
         <h1>Relatório <span class="hero-dot" aria-hidden="true"></span> <span class="hero-date">outubro 2026</span></h1>
         <p class="hero-sub"><em>ZOLF</em></p>
@@ -498,7 +512,363 @@
     <!-- ============================================================
          MÊS · AGOSTO 2026
          ============================================================ -->
-    <div data-month-block="out-2026">
+    <div data-month-block="nov-2026">
+
+      <!-- KPIs -->
+      <div class="section-head">
+        <p class="eyebrow">O mês em seis números</p>
+      </div>
+
+      <div class="kpis stagger" role="list">
+        <article class="kpi k-verde" role="listitem">
+          <p class="eyebrow label">Delivery rate</p>
+          <div class="value">99,39%</div>
+          <p class="delta">Combinado campanhas + flows</p>
+        </article>
+        <article class="kpi k-lilas" role="listitem">
+          <p class="eyebrow label">Crescimento da base</p>
+          <div class="value">+524</div>
+          <p class="delta">+9,0% · 6.239 subscritores</p>
+        </article>
+        <article class="kpi k-azul" role="listitem">
+          <p class="eyebrow label">Taxa de abertura</p>
+          <div class="value">55,35%</div>
+          <p class="delta">Média campanhas + flows</p>
+        </article>
+        <article class="kpi k-preto" role="listitem">
+          <p class="eyebrow label">Taxa de clique</p>
+          <div class="value">6,88%</div>
+          <p class="delta">Média campanhas + flows</p>
+        </article>
+        <article class="kpi k-laranja" role="listitem">
+          <p class="eyebrow label">Conversões</p>
+          <div class="value">378</div>
+          <p class="delta">315 campanhas · 63 flows</p>
+        </article>
+        <article class="kpi k-amarelo" role="listitem">
+          <p class="eyebrow label">Receita atribuída</p>
+          <div class="value">62.895,51€</div>
+          <p class="delta">85% campanhas · 15% flows</p>
+        </article>
+      </div>
+
+      <!-- ANÁLISE -->
+      <div class="section-head">
+        <p class="eyebrow">O que dizem os números</p>
+      </div>
+      <div class="analise">
+        <p>Novembro foi o melhor mês do canal até agora: <span class="ic">62.895,51€</span> atribuídos ao email, quase seis vezes o recorde anterior, os 10.892€ de maio. A maior parte veio da Black Friday, a única semana do ano com preços especiais na ZOLF, que tem a sua própria secção mais abaixo.</p>
+        <p style="margin-top:var(--sp-3)">Antes da Black Friday, as campanhas a preço cheio repetiram o padrão dos últimos meses: vendem as que mostram peças concretas. As <span class="ic">Novidades</span> de 20/11 fizeram 1.188€ e as novidades da SCALE UP tiveram 6,03% de clique, o melhor das campanhas à base fora da Black Friday. A história das peças (“Onde nascem as peças”, enviada a 1/11) teve a abertura mais alta do mês, 70%.</p>
+        <p style="margin-top:var(--sp-3)">Nos <span class="ic">flows</span>, novembro foi o primeiro mês completo com as encomendas a chegar normalmente ao Klaviyo, e nota-se: 9.128,70€ e 63 encomendas. O <span class="ic">Checkout Abandonado</span> voltou a excluir quem já comprou e converteu 4% das pessoas que recebeu, a melhor taxa dos automatismos. O Welcome recebeu 1.064 pessoas, quase o triplo de outubro, e fez 22 encomendas.</p>
+        <p style="margin-top:var(--sp-3)">A base cresceu por duas vias. O <span class="ic">pop-up</span> teve 524 submissões, com o tráfego da Black Friday a duplicar as visualizações e a taxa a subir para 1,40%, a mais alta desde a reformulação de julho e já dentro do intervalo normal para uma marca sem descontos (1% a 3%). E o convite aos compradores que nunca tinham subscrito trouxe 125 pessoas para a base. Quem não aceitou foi suprimido a 13/11 e fica de fora, como já estava. Com estas entradas, 88 saídas pelo Sunset e 115 cancelamentos, a base fecha em cerca de 6.239 subscritores.</p>
+        <p style="margin-top:var(--sp-3)">Em suma, a Black Friday mostrou o que uma base pequena mas atenta consegue fazer numa semana em que tem uma razão para comprar, e fê-lo sem baixar o valor de cada encomenda. Em dezembro voltamos ao preço cheio, com o Natal.</p>
+      </div>
+
+      <!-- DESTAQUES -->
+      <div class="section-head">
+        <p class="eyebrow">Destaques do mês</p>
+      </div>
+      <div class="destaques stagger">
+        <article class="destaque">
+          <div class="badge b-verde" aria-hidden="true">✓</div>
+          <div class="body-d">
+            <h3>O acesso antecipado foi o momento mais forte do ano</h3>
+            <p class="sub">Os emails de 25 e 26/11 fizeram 25.155€, metade da Black Friday. O de 25/11 foi a melhor campanha do mês, com 93 encomendas.</p>
+          </div>
+        </article>
+        <article class="destaque">
+          <div class="badge b-verde" aria-hidden="true">✓</div>
+          <div class="body-d">
+            <h3>Com desconto, o cesto não encolheu</h3>
+            <p class="sub">Valor médio de 171€ na Black Friday, contra 175€ em outubro a preço cheio. Os escalões levaram as pessoas a juntar peças.</p>
+          </div>
+        </article>
+        <article class="destaque">
+          <div class="badge b-verde" aria-hidden="true">✓</div>
+          <div class="body-d">
+            <h3>O pop-up entrou no intervalo normal</h3>
+            <p class="sub">524 submissões e uma taxa de 1,40%, a mais alta desde a reformulação de julho. Este mês, as entradas superaram largamente as saídas do Sunset.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- BLACK FRIDAY -->
+      <div class="section-head">
+        <p class="eyebrow">Black Friday</p>
+      </div>
+      <div class="analise">
+        <p>A ZOLF não faz descontos durante o ano, e a Black Friday é a exceção. Este ano funcionou por escalões: 20% numa ou duas peças, 25% em três e 30% em quatro ou mais, em toda a coleção exceto o tailoring por medida. Quem tinha conta na loja entrou um dia antes, com <span class="ic">acesso antecipado</span> a 25/11.</p>
+        <p style="margin-top:var(--sp-3)">As seis campanhas de 24 a 30/11 fizeram <strong>50.528,02€</strong> e 295 encomendas, 94% da receita das campanhas do mês. Cada email rendeu 1,34€, contra 0,17€ nas campanhas a preço cheio do início de novembro. O acesso antecipado foi o momento mais forte: os dois emails de 25 e 26/11 somaram 25.155€, metade da Black Friday, e o de 25/11 foi a melhor campanha do mês (6,62% de clique, 93 encomendas).</p>
+        <p style="margin-top:var(--sp-3)">O valor médio por encomenda ficou nos <span class="ic">171€</span>, praticamente igual aos 175€ de outubro, a preço cheio. Os escalões fizeram o que deviam: com desconto, as pessoas levaram mais peças, e o cesto não encolheu. O email dos looks para chegar aos 30% (29/11) foi o que menos resultou, com 2,09% de clique e um valor médio de 159€: a ideia de montar o cesto já estava feita nos emails anteriores.</p>
+        <p style="margin-top:var(--sp-3)">Com seis emails em sete dias, o cancelamento subiu para 0,18% por envio, acima do habitual nesta base, mas longe de qualquer sinal de alerta. A abertura desceu de 60% para perto de 50% ao longo da semana, o que é normal com esta frequência.</p>
+      </div>
+      <div class="kpis stagger" role="list">
+        <article class="kpi k-amarelo" role="listitem">
+          <p class="eyebrow label">Receita Black Friday</p>
+          <div class="value">50.528€</div>
+          <p class="delta">94% da receita das campanhas</p>
+        </article>
+        <article class="kpi k-laranja" role="listitem">
+          <p class="eyebrow label">Encomendas</p>
+          <div class="value">295</div>
+          <p class="delta">Em 6 campanhas, de 24 a 30/11</p>
+        </article>
+        <article class="kpi k-verde" role="listitem">
+          <p class="eyebrow label">Valor médio</p>
+          <div class="value">171€</div>
+          <p class="delta">175€ em outubro, a preço cheio</p>
+        </article>
+        <article class="kpi k-azul" role="listitem">
+          <p class="eyebrow label">Receita por envio</p>
+          <div class="value">1,34€</div>
+          <p class="delta">0,17€ nas campanhas a preço cheio</p>
+        </article>
+        <article class="kpi k-lilas" role="listitem">
+          <p class="eyebrow label">Acesso antecipado</p>
+          <div class="value">25.155€</div>
+          <p class="delta">25 e 26/11, metade da Black Friday</p>
+        </article>
+        <article class="kpi k-preto" role="listitem">
+          <p class="eyebrow label">Cancelamento</p>
+          <div class="value">0,18%</div>
+          <p class="delta">Por envio, nos seis emails</p>
+        </article>
+      </div>
+
+      <details class="toggle">
+        <summary>
+          <span class="summary-left">
+            <span class="summary-eyebrow eyebrow">BF</span>
+            <span class="summary-title">A semana da Black Friday</span>
+          </span>
+          <span class="summary-right">
+            <span class="count-pill">6 campanhas · 24 a 30 nov.</span>
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+          </span>
+        </summary>
+        <div class="toggle-body">
+          <div class="table-wrap">
+            <table class="t" aria-label="Campanhas da Black Friday">
+              <thead>
+                <tr>
+                  <th>Data</th><th style="text-align:left;padding-left:14px">Email</th><th>Envios</th><th>Aberturas</th><th>Cliques</th><th>Encomendas</th><th>Receita</th><th>Valor médio</th><th>Receita/envio</th>
+                  <th style="text-align:left;padding-left:14px">O que fazia</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="white-space:nowrap">24 nov.</td><td class="l">Amanhã, uma vez por ano</td><td>6.159</td><td>59,99%</td><td class="c-good">3,16%</td><td>61</td><td>12.544,17€</td><td>206€</td><td>2,04€</td><td class="note">Mensagem do Luís na véspera: porquê só uma vez por ano, e como funcionam os escalões</td></tr>
+                <tr class="alt"><td style="white-space:nowrap">25 nov.</td><td class="l">O seu acesso antecipado</td><td>6.142</td><td>55,21%</td><td class="c-good">6,62%</td><td>93</td><td>16.213,83€</td><td>174€</td><td>2,64€</td><td class="note">Abre o acesso antecipado a quem tem conta</td></tr>
+                <tr><td style="white-space:nowrap">26 nov.</td><td class="l">O acesso antecipado termina às 14h00</td><td>6.136</td><td>53,39%</td><td class="c-good">3,94%</td><td>57</td><td>8.941,50€</td><td>157€</td><td>1,46€</td><td class="note">Último aviso antes de abrir ao público, sem quem já comprou</td></tr>
+                <tr class="alt"><td style="white-space:nowrap">27 nov.</td><td class="l">Peças com 20% extra</td><td>6.339</td><td>53,30%</td><td class="c-good">5,40%</td><td>38</td><td>5.391,02€</td><td>142€</td><td>0,85€</td><td class="note">Peças de stock baixo com 20% extra, somado aos escalões</td></tr>
+                <tr><td style="white-space:nowrap">29 nov.</td><td class="l">Como chegar aos 30%</td><td>6.260</td><td>50,97%</td><td>2,09%</td><td>17</td><td>2.709,01€</td><td>159€</td><td>0,43€</td><td class="note">Quatro looks de quatro peças, já nos 30%. Só para os ativos desde 23/11</td></tr>
+                <tr class="alt"><td style="white-space:nowrap">30 nov.</td><td class="l">Termina hoje, às 23h59</td><td>6.539</td><td>49,38%</td><td>2,65%</td><td>29</td><td>4.728,49€</td><td>163€</td><td>0,72€</td><td class="note">Último dia, sem quem já comprou</td></tr>
+                <tr class="row-total"><td class="l" colspan="2">Total Black Friday · 6 campanhas</td><td>37.575</td><td>53,65%</td><td>3,96%</td><td>295</td><td>50.528,02€</td><td>171€</td><td>1,34€</td><td class="note"></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <!-- DETALHE -->
+      <div class="section-head">
+        <p class="eyebrow">Detalhe</p>
+      </div>
+
+      <!-- 01 · EVOLUÇÃO MENSAL -->
+      <details class="toggle" open>
+        <summary>
+          <span class="summary-left">
+            <span class="summary-eyebrow eyebrow">01</span>
+            <span class="summary-title">Evolução mensal</span>
+          </span>
+          <span class="summary-right">
+            <span class="count-pill">9 meses · Mar a Nov</span>
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+          </span>
+        </summary>
+        <div class="toggle-body">
+          <div class="table-wrap">
+            <table class="t" aria-label="Evolução mensal">
+              <thead>
+                <tr>
+                  <th>Mês</th><th>Envios</th><th>Campanhas</th><th>Entregues</th>
+                  <th>Aberturas</th><th>Cliques</th><th>Unsub</th><th>Subscritos</th>
+                  <th>Crescim.</th><th>Receita</th><th>Conversão</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="col-mes">mar. 2026</td><td>23.732</td><td>6</td><td>99,45%</td><td class="c-good">59,06%</td><td class="c-good">6,06%</td><td>0,18%</td><td>3.828</td><td class="c-bom">+3,7%</td><td>3.724,40€</td><td>46</td></tr>
+                <tr><td class="col-mes">abr. 2026</td><td>25.624</td><td>6</td><td>99,17%</td><td class="c-good">58,86%</td><td class="c-good">7,72%</td><td>0,05%</td><td>4.111</td><td class="c-good">+7,4%</td><td>8.397,67€</td><td>52</td></tr>
+                <tr><td class="col-mes">mai. 2026</td><td>30.152</td><td>6</td><td>99,31%</td><td class="c-good">60,20%</td><td class="c-good">8,56%</td><td>0,10%</td><td>6.054</td><td class="c-good">+47,3%</td><td>10.891,78€</td><td>77</td></tr>
+                <tr><td class="col-mes">jun. 2026</td><td>24.815</td><td>5</td><td>99,61%</td><td class="c-good">63,01%</td><td class="c-good">6,41%</td><td>0,06%</td><td>6.350</td><td class="c-bom">+4,9%</td><td>6.963,10€</td><td>56</td></tr>
+                <tr><td class="col-mes">jul. 2026</td><td>29.264</td><td>6</td><td>99,73%</td><td class="c-good">59,40%</td><td class="c-good">5,68%</td><td>0,07%</td><td>6.580</td><td class="c-bom">+3,6%</td><td>8.785,64€</td><td>61</td></tr>
+                <tr><td class="col-mes">ago. 2026</td><td>33.825</td><td>7</td><td>99,57%</td><td class="c-good">59,44%</td><td class="c-good">5,81%</td><td>0,09%</td><td>6.434</td><td class="c-bom">+3,3%</td><td>6.898,48€</td><td>45</td></tr>
+                <tr><td class="col-mes">set. 2026</td><td>29.112</td><td>7</td><td>99,68%</td><td class="c-good">60,21%</td><td class="c-good">5,90%</td><td>0,10%</td><td>6.191</td><td class="c-warn">+1,6%</td><td>4.060,99€</td><td>30</td></tr>
+                <tr><td class="col-mes">out. 2026</td><td>23.463</td><td>8</td><td>99,49%</td><td class="c-good">57,36%</td><td class="c-good">6,11%</td><td>0,21%</td><td>5.793</td><td class="c-warn">+2,4%</td><td>4.719,00€</td><td>29</td></tr>
+                <tr class="is-current"><td class="col-mes">nov. 2026</td><td>63.223</td><td>11</td><td>99,39%</td><td class="c-good">55,35%</td><td class="c-good">6,88%</td><td>0,19%</td><td>6.239</td><td class="c-good">+9,0%</td><td>62.895,51€</td><td>378</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:var(--sp-3);font-size:12px;line-height:1.5;color:var(--ns-preto);opacity:.6">A coluna Crescim. conta as entradas novas do mês, as submissões dos pop-ups. Em novembro entraram 524 pessoas pelo pop-up e 125 compradores pelo convite à base; saíram 88 pelo flow Sunset e 115 por cancelamento. Os 6.239 subscritores são uma conta feita a partir de outubro, não uma leitura direta do Klaviyo.</p>
+        </div>
+      </details>
+
+      <!-- 02 · CAMPANHAS -->
+      <details class="toggle">
+        <summary>
+          <span class="summary-left">
+            <span class="summary-eyebrow eyebrow">02</span>
+            <span class="summary-title">Campanhas</span>
+          </span>
+          <span class="summary-right">
+            <span class="count-pill">11 campanhas · novembro 2026</span>
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+          </span>
+        </summary>
+        <div class="toggle-body">
+          <div class="table-wrap">
+            <table class="t" aria-label="Campanhas de novembro 2026">
+              <thead>
+                <tr>
+                  <th style="text-align:left;padding-left:14px">Campanha</th>
+                  <th style="text-align:left;padding-left:14px">Subject Line</th>
+                  <th>Data</th><th>Envios</th><th>Entregues</th>
+                  <th>Aberturas</th><th>Cliques</th><th>Unsub</th><th>Spam</th>
+                  <th>Receita</th><th>Status</th>
+                  <th style="text-align:left;padding-left:14px">Nota</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="l">09'Outubro | Onde nascem as peças</td><td class="subject">Uma parte da ZOLF que raramente aparece</td><td>01 nov.</td><td>4.802</td><td>99,75%</td><td class="c-good">70,10%</td><td>2,80%</td><td>0,06%</td><td>0,00%</td><td>722,09€</td><td><span class="status st-warn">↑ A Melhorar</span></td><td class="note">4 encomendas com AOV de 181€. Último tema do calendário de outubro, enviado a 1/11. A melhor abertura do mês (70%)</td></tr>
+                <tr class="alt"><td class="l">01'Novembro | Feira Noivos (Aveiro)</td><td class="subject">Temos 2 convites para si</td><td>04 nov.</td><td>159</td><td>98,74%</td><td>48,41%</td><td>0,64%</td><td>0,64%</td><td>0,00%</td><td>0,00€</td><td><span class="status st-seg">⭐ Segmentado</span></td><td class="note">Sem encomendas atribuídas. Convite para o stand na feira de Aveiro, só para a zona. O objetivo era a visita, não a venda online</td></tr>
+                <tr><td class="l">02'Novembro | Parka Impermeável Reversível</td><td class="subject">Já sabe o que vestir quando chover?</td><td>08 nov.</td><td>5.349</td><td>99,72%</td><td class="c-good">66,65%</td><td class="c-good">4,35%</td><td>0,21%</td><td>0,02%</td><td>609,30€</td><td><span class="status st-bom">✓ Bom</span></td><td class="note">6 encomendas com AOV de 102€. Lançamento de uma peça, com dois looks</td></tr>
+                <tr class="alt"><td class="l">03'Novembro | Novidades Scale Up</td><td class="subject">Pele e lã, para o inverno inteiro</td><td>16 nov.</td><td>4.687</td><td>99,74%</td><td class="c-good">70,42%</td><td class="c-good">6,03%</td><td>0,11%</td><td>0,04%</td><td>719,10€</td><td><span class="status st-good">✓ Excelente</span></td><td class="note">4 encomendas com AOV de 180€. Três peças novas da SCALE UP, com o Paulo Pires</td></tr>
+                <tr><td class="l">04'Novembro | Novidades</td><td class="subject">O que entrou na coleção esta semana</td><td>20 nov.</td><td>4.701</td><td>99,74%</td><td class="c-good">68,05%</td><td class="c-good">5,31%</td><td>0,11%</td><td>0,00%</td><td>1.188,30€</td><td><span class="status st-good">✓ Excelente</span></td><td class="note">6 encomendas com AOV de 198€. Peças novas da coleção</td></tr>
+                <tr class="alt"><td class="l">05'Novembro | Anunciar descontos</td><td class="subject">Amanhã, primeiro para si</td><td>24 nov.</td><td>6.159</td><td>99,14%</td><td class="c-good">59,99%</td><td class="c-good">3,16%</td><td>0,20%</td><td>0,00%</td><td>12.544,17€</td><td><span class="status st-reg">→ Regular</span></td><td class="note">61 encomendas com AOV de 206€. Mensagem do Luís na véspera: a única vez no ano com preços especiais, e como funcionam os escalões</td></tr>
+                <tr><td class="l">06'Novembro | Acesso antecipado descontos</td><td class="subject">Os preços especiais do ano já começaram</td><td>25 nov.</td><td>6.142</td><td>99,35%</td><td class="c-good">55,21%</td><td class="c-good">6,62%</td><td>0,15%</td><td>0,00%</td><td>16.213,83€</td><td><span class="status st-good">✓ Excelente</span></td><td class="note">🌟 93 encomendas com AOV de 174€. Abertura do acesso antecipado para quem tem conta</td></tr>
+                <tr class="alt"><td class="l">07'Novembro | Acesso antecipado últimas horas</td><td class="subject">Até às 14h00, ainda é só para si</td><td>26 nov.</td><td>6.136</td><td>99,27%</td><td class="c-good">53,39%</td><td class="c-good">3,94%</td><td>0,18%</td><td>0,00%</td><td>8.941,50€</td><td><span class="status st-reg">→ Regular</span></td><td class="note">57 encomendas com AOV de 157€. Fim do acesso antecipado, sem quem já tinha comprado</td></tr>
+                <tr><td class="l">08'Novembro | 20% Extra</td><td class="subject">20% extra, enquanto houver o seu tamanho</td><td>27 nov.</td><td>6.339</td><td>99,32%</td><td class="c-good">53,30%</td><td class="c-good">5,40%</td><td>0,17%</td><td>0,00%</td><td>5.391,02€</td><td><span class="status st-good">✓ Excelente</span></td><td class="note">38 encomendas com AOV de 142€. 20% extra em peças de stock baixo, somado aos escalões</td></tr>
+                <tr class="alt"><td class="l">09'Novembro | Sugestões looks</td><td class="subject">Com quatro peças, chega aos 30%</td><td>29 nov.</td><td>6.260</td><td>99,38%</td><td class="c-good">50,97%</td><td>2,09%</td><td>0,16%</td><td>0,00%</td><td>2.709,01€</td><td><span class="status st-warn">↑ A Melhorar</span></td><td class="note">17 encomendas com AOV de 159€. Quatro looks de quatro peças, já nos 30%. Enviado só aos ativos desde 23/11</td></tr>
+                <tr><td class="l">10'Novembro | Sugestões presentes</td><td class="subject">Último dia com até 30% na ZOLF</td><td>30 nov.</td><td>6.539</td><td>99,24%</td><td>49,38%</td><td>2,65%</td><td>0,22%</td><td>0,00%</td><td>4.728,49€</td><td><span class="status st-warn">↑ A Melhorar</span></td><td class="note">29 encomendas com AOV de 163€. Último dia, sem quem já tinha comprado</td></tr>
+                <tr class="row-total"><td class="l" colspan="3">Total Novembro · 11 campanhas</td><td>57.273</td><td>99,40%</td><td>58,72%</td><td>3,91%</td><td>0,20%</td><td>0,01%</td><td>53.766,81€</td><td></td><td class="note">315 encomendas, AOV 171€</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <!-- 03 · AUTOMATISMOS · VISÃO GERAL -->
+      <details class="toggle">
+        <summary>
+          <span class="summary-left">
+            <span class="summary-eyebrow eyebrow">03</span>
+            <span class="summary-title">Automatismos · Out vs Nov</span>
+          </span>
+          <span class="summary-right">
+            <span class="count-pill">8 métricas · evolução</span>
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+          </span>
+        </summary>
+        <div class="toggle-body">
+          <div class="table-wrap">
+            <table class="t" aria-label="Visão geral dos flows · Outubro vs Novembro">
+              <thead>
+                <tr>
+                  <th style="text-align:left;padding-left:14px">Métrica</th>
+                  <th>Outubro 2026</th><th>Novembro 2026</th><th>Variação</th><th>Status Nov</th><th>Benchmark</th>
+                  <th style="text-align:left;padding-left:14px">Nota</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="l">Destinatários</td><td>1.453</td><td>4.775</td><td>+228,6%</td><td></td><td>—</td><td class="note">Mais gente no Welcome (pop-up da Black Friday) e entram os dois flows de convite aos compradores, que não existiam em outubro</td></tr>
+                <tr class="alt"><td class="l">Entregues</td><td>99,52%</td><td>98,83%</td><td>−0,69pp</td><td><span class="status st-good">✓ Excelente</span></td><td>&gt;98%</td><td class="note">Desce com o convite aos compradores, enviado a endereços antigos que nunca tinham recebido emails da ZOLF</td></tr>
+                <tr><td class="l">Aberturas</td><td>57,19%</td><td>51,98%</td><td>−5,21pp</td><td><span class="status st-good">✓ Excelente</span></td><td>&gt;35%</td><td class="note">O convite aos compradores (backfill) vai a quem nunca subscreveu e abre menos</td></tr>
+                <tr class="alt"><td class="l">Cliques</td><td>8,88%</td><td>9,84%</td><td>+0,96pp</td><td><span class="status st-good">✓ Excelente</span></td><td>&gt;3%</td><td class="note">Mais do triplo do benchmark, com o Welcome a 14,66%</td></tr>
+                <tr><td class="l">Conversões</td><td>0,69%</td><td>1,32%</td><td>+0,63pp</td><td><span class="status st-reg">→ Regular</span></td><td>&gt;3%</td><td class="note">63 encomendas em 4.775 destinatários. Sem os dois convites, que não são para vender, sobe para 1,92%</td></tr>
+                <tr class="alt"><td class="l">Spam</td><td>0,07%</td><td>0,02%</td><td>−0,05pp</td><td><span class="status st-warn">↑ A Melhorar</span></td><td>&lt;0,01%</td><td class="note">1 queixa de spam no mês, no convite aos compradores</td></tr>
+                <tr><td class="l">Unsubscribe</td><td>0,14%</td><td>0,19%</td><td>+0,05pp</td><td><span class="status st-good">✓ Excelente</span></td><td>&lt;0,30%</td><td class="note"></td></tr>
+                <tr class="alt"><td class="l">Receita</td><td>1.388,40€</td><td>9.128,70€</td><td>+557,5%</td><td>—</td><td>—</td><td class="note">Primeiro mês completo com a sincronização das encomendas reposta, e com o tráfego da Black Friday</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:var(--sp-3);font-size:12px;line-height:1.5;color:var(--ns-preto);opacity:.6">Os valores acima excluem o flow Sunset, que serve para higiene da lista e não para vender. Aparece em detalhe na secção seguinte.</p>
+        </div>
+      </details>
+
+      <!-- 04 · PERFORMANCE POR FLOW -->
+      <details class="toggle">
+        <summary>
+          <span class="summary-left">
+            <span class="summary-eyebrow eyebrow">04</span>
+            <span class="summary-title">Performance por flow</span>
+          </span>
+          <span class="summary-right">
+            <span class="count-pill">6 flows · novembro 2026</span>
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+          </span>
+        </summary>
+        <div class="toggle-body">
+          <div class="table-wrap">
+            <table class="t" aria-label="Performance por flow · Novembro 2026">
+              <thead>
+                <tr>
+                  <th style="text-align:left;padding-left:14px">Flow</th>
+                  <th>Destinatários</th><th>Entregues</th><th>Aberturas</th><th>Cliques</th>
+                  <th>Conversão</th><th>Receita</th><th>Receita/destinatário</th>
+                  <th>Status</th>
+                  <th style="text-align:left;padding-left:14px">Notas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="l">Welcome Flow</td><td>1.064</td><td>98,59%</td><td class="c-good">57,80%</td><td class="c-good">14,66%</td><td>22 (2,07%)</td><td>3.484,66€</td><td>3,28€</td><td><span class="status st-good">✓ Excelente</span></td><td class="note">Recebeu 1.064 pessoas, contra 364 em outubro, com o pop-up a captar 524 registos</td></tr>
+                <tr class="alt"><td class="l">Checkout Abandonado</td><td>540</td><td>97,04%</td><td class="c-good">47,96%</td><td class="c-good">6,30%</td><td>22 (4,07%)</td><td>2.837,37€</td><td>5,25€</td><td><span class="status st-good">✓ Excelente</span></td><td class="note">A melhor taxa de conversão dos flows (4%). Já com a sincronização das encomendas reposta, volta a excluir quem compra</td></tr>
+                <tr><td class="l">Abandono Página</td><td>1.409</td><td>99,72%</td><td class="c-good">56,64%</td><td class="c-good">8,02%</td><td>14 (0,99%)</td><td>2.223,97€</td><td>1,58€</td><td><span class="status st-bom">✓ Bom</span></td><td class="note"></td></tr>
+                <tr class="alt"><td class="l">Convite à base (backfill)</td><td>1.670</td><td>98,80%</td><td class="c-good">45,87%</td><td class="c-good">9,46%</td><td>4 (0,24%)</td><td>399,50€</td><td>0,24€</td><td><span class="status st-seg">⭐ Consentimento</span></td><td class="note">Convite único a quem comprou e nunca subscreveu. O objetivo é a subscrição, não a venda: 125 compradores aceitaram</td></tr>
+                <tr><td class="l">Convite à base (compradores)</td><td>92</td><td>98,91%</td><td class="c-good">47,83%</td><td class="c-good">9,78%</td><td>1 (1,09%)</td><td>183,20€</td><td>1,99€</td><td><span class="status st-seg">⭐ Consentimento</span></td><td class="note">O mesmo convite, contínuo, para cada novo comprador que não subscreve</td></tr>
+                <tr class="alt"><td class="l">Sunset</td><td>1.175</td><td>99,32%</td><td>6,21%</td><td>1,02%</td><td>1 (0,09%)</td><td>150,23€</td><td>0,13€</td><td><span class="status st-sun">☾ Higiene</span></td><td class="note">Fala com quem não abre há mais de 100 dias. Não conta para as médias</td></tr>
+                <tr class="row-total"><td class="l" colspan="2">Total Novembro · 5 flows (sem Sunset)</td><td>98,83%</td><td>51,98%</td><td>9,84%</td><td>63 (1,32%)</td><td>9.128,70€</td><td>1,91€</td><td></td><td class="note"></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <!-- 05 · CAPTAÇÃO · POP-UPS -->
+      <details class="toggle">
+        <summary>
+          <span class="summary-left">
+            <span class="summary-eyebrow eyebrow">05</span>
+            <span class="summary-title">Captação · Pop-ups</span>
+          </span>
+          <span class="summary-right">
+            <span class="count-pill">2 formulários · novembro 2026</span>
+            <span class="chev" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3,5 7,9 11,5"/></svg></span>
+          </span>
+        </summary>
+        <div class="toggle-body">
+          <div class="table-wrap">
+            <table class="t" aria-label="Pop-ups de novembro 2026">
+              <thead>
+                <tr>
+                  <th style="text-align:left;padding-left:14px">Pop-up</th>
+                  <th>Visualizações</th><th>Submissões</th><th>Taxa submissão</th>
+                  <th style="text-align:left;padding-left:14px">Nota</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="l">Pop-up principal · Armário Cápsula</td><td>35.570</td><td>499</td><td>1,40%</td><td class="note">A taxa mais alta desde a reformulação de julho, contra 0,83% em outubro, com o dobro das visualizações (tráfego da Black Friday)</td></tr>
+                <tr class="alt"><td class="l">Exit Intent</td><td>1.785</td><td>25</td><td>1,40%</td><td class="note">Mais do dobro da taxa de outubro (0,59%)</td></tr>
+                <tr class="row-total"><td class="l">Total · 2 pop-ups</td><td>37.355</td><td>524</td><td>1,40%</td><td class="note">Visualizações a duplicar face a outubro (+105%), e a taxa também</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+    </div>
+    <!-- /[data-month-block="nov-2026"] -->
+
+    <div data-month-block="out-2026" hidden>
 
       <!-- KPIs -->
       <div class="section-head">
