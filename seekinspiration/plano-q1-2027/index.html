@@ -172,6 +172,8 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 .owner{font:700 12px/1 var(--font-sans);letter-spacing:.06em;text-transform:uppercase}
 
 /* PLANO */
+.plan-head{background:var(--ns-lilas);color:var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-6) var(--sp-5)}
+.plan-head .lead{margin:0}
 .tl-legend{font-size:14px;display:flex;align-items:center;gap:8px;margin-top:var(--sp-4)}
 .tl-legend i{width:12px;height:12px;border-radius:50%;background:var(--ns-laranja);display:inline-block}
 .tl{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-4);position:relative}
@@ -211,6 +213,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
   .srow{grid-template-columns:repeat(2,1fr)}
   .opps,.needs{grid-template-columns:repeat(2,1fr)}
   .tl{grid-template-columns:1fr}
+  .plan-head{padding:var(--sp-5) var(--sp-3)}
   .tl::before{display:none}
 }
 @media (max-width:640px){
@@ -417,9 +420,11 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
   </section>
 
   <section id="plano">
+    <div class="plan-head">
     <p class="eyebrow">06 · Plano para o 1.º trimestre de 2027</p>
     <h2>Janeiro a março: recuperar quem já esteve perto de comprar</h2>
     <p class="lead">Os automatismos do trimestre vão para quem já disse sim uma vez: ex-alunas, quem pediu reunião e não comprou, quem faltou e quem recebeu proposta. As campanhas continuam a alargar a base.</p>
+    </div>
     <p class="tl-legend"><i></i>Fio do trimestre: quem pediu reunião e não comprou</p>
 
     <div class="tl">
