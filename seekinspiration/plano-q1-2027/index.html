@@ -89,6 +89,13 @@ section{padding:var(--sp-8) 0 0}
 .callout strong{color:var(--ns-amarelo)}
 
 
+.focus{margin-top:var(--sp-5);background:var(--ns-amarelo);color:var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-5)}
+.focus h3{font-size:26px;margin-bottom:var(--sp-2)}
+.focus p{max-width:70ch}
+.fsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-top:var(--sp-3)}
+.fsteps div{border-top:1.5px solid var(--ns-preto);padding-top:var(--sp-2);font-size:15px}
+.fsteps b{display:block;font-family:var(--font-serif);font-size:22px;margin-bottom:4px}
+
 /* PEDIDOS */
 h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 .reqs{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-2) var(--sp-3)}
@@ -202,7 +209,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 @media (max-width:640px){
   .wrap{padding:0 var(--sp-3)}
   section{padding-top:var(--sp-7)}
-  .g4,.g3,.g2,.goals,.funnel,.funnel.f5,.paths,.steps2,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
+  .g4,.g3,.g2,.goals,.funnel,.funnel.f5,.paths,.steps2,.fsteps,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
   .hero-top{margin-bottom:var(--sp-6)}
     .big{font-size:48px}
   .card{padding:var(--sp-4)}
@@ -366,9 +373,9 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
       </div>
     </div>
     <div class="opps">
-      <div class="opp c-laranja"><div class="num">1.000</div><h3>O perfil CEO de Beleza</h3><p>Faturam mais de 1.500 € por mês e não são alunas. Mais de metade não recebia nada. O primeiro envio só para elas (10/12) abriu acima da média.</p><span class="pill">prioridade 1</span></div>
-      <div class="opp c-azul"><div class="num">4.280</div><h3>Pediram reunião e não compraram</h3><p>Já levantaram a mão uma vez. A maioria não recebe campanhas e ninguém lhes perguntou o que travou.</p><span class="pill">prioridade 2</span></div>
-      <div class="opp c-verde"><div class="num">4.000+</div><h3>Alunas, só 786 identificadas</h3><p>No GHL, só uma pequena parte das alunas está marcada como tal. Sem isso, há alunas fora da ponte para a mentoria.</p><span class="pill">a arrumar</span></div>
+      <div class="opp c-laranja"><div class="num">40%</div><h3>O perfil CEO de Beleza abre mais</h3><p>São cerca de 1.000 profissionais que faturam mais de 1.500 € por mês e não são alunas. O primeiro envio só para elas, a 10/12, chegou a 639 pessoas e abriu 40%, acima da média de 34% da conta.</p><span class="pill">prioridade 1</span></div>
+      <div class="opp c-azul"><div class="num">4.280</div><h3>Pediram reunião e não compraram</h3><p>Já levantaram a mão uma vez. Cerca de 1.400 recebem a newsletter normal. É o público a recuperar neste trimestre, com um percurso próprio.</p><span class="pill">prioridade 2</span></div>
+      <div class="opp c-verde"><div class="num">786</div><h3>Alunas identificadas no GHL</h3><p>A marca fala em mais de 4.000 alunas e só 786 estão marcadas como tal. Vale perceber porquê: turmas anteriores ao GHL, inscrições feitas por fora ou tags que ficaram por pôr.</p><span class="pill">a perceber</span></div>
       <div class="opp c-amarelo"><div class="num">1.200</div><h3>Recebem, mas não sabemos quanto faturam</h3><p>Sem esse dado, falamos com todas da mesma maneira. Uma pergunta num clique resolve.</p><span class="pill pill--solid">a qualificar</span></div>
       <div class="opp c-lilas"><div class="num">320</div><h3>A crescer (500 € a 1.500 €)</h3><p>O público natural do CSD: atrair clientes, subir o ticket médio, organizar a agenda.</p><span class="pill">a trabalhar</span></div>
       <div class="opp c-linha"><div class="num">7.800</div><h3>A base antiga (2023)</h3><p>Entra no fim e aos poucos, só com a reputação estável. Primeiro quem tem mais probabilidade de abrir.</p><span class="pill">por último</span></div>
@@ -385,7 +392,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
       <div class="a"><h3>A página do CSD está desatualizada</h3><p>Promete aulas ao vivo, e o curso é gravado. Enquanto não houver página nova, mandamos os cliques de venda para o WhatsApp.</p><span class="owner">Equipa SEEK</span></div>
       <div class="a"><h3>Quem clica precisa de seguimento</h3><p>Até novembro, a maior parte de quem clicou nunca foi contactada. Agora o clique cria tarefa para a equipa comercial. Falta garantir que todas são trabalhadas.</p><span class="owner">Equipa SEEK + notSPAM.studio</span></div>
       <div class="a"><h3>As respostas aos emails precisam de dono</h3><p>Das 6 pessoas que responderam ao email do diagnóstico, 4 ficaram sem resposta e uma aceitou reunião que nunca foi marcada. As respostas precisam de alguém que as veja todos os dias.</p><span class="owner">Equipa SEEK</span></div>
-      <div class="a"><h3>As tags de alunas</h3><p>Há alunas que deviam receber e não recebem, porque não estão marcadas como alunas ou não têm a tag newsletter. Revemos as tags juntas.</p><span class="owner">notSPAM.studio + equipa SEEK</span></div>
+      <div class="a"><h3>Porque não estão todas as alunas identificadas</h3><p>Só 786 contactos têm tag de aluna. Perceber de onde vem a diferença (turmas antigas, inscrições por fora, tags por pôr) e acertar as tags com a lista de turmas.</p><span class="owner">notSPAM.studio + equipa SEEK</span></div>
       <div class="a"><h3>Reuniões pedidas fora do perfil</h3><p>Uma parte grande dos pedidos de reunião vem de quem fatura menos de 500 €. A pergunta da faturação ajuda a filtrar antes.</p><span class="owner">notSPAM.studio</span></div>
       <div class="a"><h3>Faltas às reuniões</h3><p>As 3 reuniões marcadas a partir dos pedidos do email falharam, mesmo com o lembrete no próprio dia. Vale testar a confirmação na véspera e marcar mais perto do pedido.</p><span class="owner">Equipa SEEK + notSPAM.studio</span></div>
     </div>
@@ -447,6 +454,17 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
           <li>Perfil CEO: convite para a conversa com a equipa</li>
         </ul></div>
       </article>
+    </div>
+
+    <div class="focus">
+      <p class="eyebrow">Público prioritário do trimestre</p>
+      <h3>Recuperar quem pediu reunião e não comprou</h3>
+      <p>São mais de 4.000 pessoas que já quiseram falar com a equipa. As que recebem campanhas (cerca de 1.400) leem a mesma newsletter que todas as outras. Propomos dar-lhes um percurso próprio, ao longo dos três meses.</p>
+      <div class="fsteps">
+        <div><b>Janeiro</b>Separar por quando pediram a reunião e pela faturação. Começar pelas mais recentes e por quem fatura mais de 500 € por mês.</div>
+        <div><b>Fevereiro</b>Uma sequência curta sobre o que costuma travar a decisão (o tempo, o dinheiro, o medo de não conseguir aplicar), com alunas que hesitaram e avançaram.</div>
+        <div><b>Março</b>Um convite concreto para voltar a falar, pelo WhatsApp, com a equipa a ligar no próprio dia.</div>
+      </div>
     </div>
 
     <div class="goals">
