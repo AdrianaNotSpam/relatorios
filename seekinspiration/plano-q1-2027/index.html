@@ -141,9 +141,11 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 /* BASE */
 .reach{background:var(--ns-verde);color:var(--ns-branco);border-radius:var(--r-card);padding:var(--sp-5)}
 .reach .bar{height:28px;border-radius:var(--r-pill);background:rgba(230,230,230,.18);overflow:hidden;margin:var(--sp-3) 0 var(--sp-2)}
-.reach .bar i{display:block;height:100%;width:23%;background:var(--ns-amarelo);border-radius:var(--r-pill)}
+.reach .bar i{display:block;height:100%;width:67%;background:var(--ns-amarelo);border-radius:var(--r-pill)}
 .reach .legend{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--sp-2);font-size:14px}
 .reach h3{font-size:24px}
+.steps2{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-4);margin-top:var(--sp-4);border-top:1px solid rgba(230,230,230,.4);padding-top:var(--sp-3);font-size:15px}
+.steps2 b{display:block;font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
 .opps{margin-top:var(--sp-3);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3)}
 .opp{border-radius:var(--r-card);padding:var(--sp-4);display:flex;flex-direction:column}
 .opp .num{font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1;margin-bottom:var(--sp-2)}
@@ -200,7 +202,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 @media (max-width:640px){
   .wrap{padding:0 var(--sp-3)}
   section{padding-top:var(--sp-7)}
-  .g4,.g3,.g2,.goals,.funnel,.funnel.f5,.paths,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
+  .g4,.g3,.g2,.goals,.funnel,.funnel.f5,.paths,.steps2,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
   .hero-top{margin-bottom:var(--sp-6)}
     .big{font-size:48px}
   .card{padding:var(--sp-4)}
@@ -352,12 +354,16 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
     <div class="sec-head">
       <p class="eyebrow">04 · O que encontrámos na base</p>
       <h2>O problema nunca foi a abertura</h2>
-      <p>Quem recebe lê. O que faltava era chegar às pessoas certas e dar-lhes uma razão para clicar. Hoje as campanhas só chegam a uma pequena parte da base.</p>
+      <p>Quem recebe lê. O que falta é chegar a todas as pessoas certas<br>e dar-lhes uma razão para clicar.</p>
     </div>
     <div class="reach">
-      <h3>Menos de 1 em cada 4 contactos com email recebe as campanhas</h3>
-      <div class="bar" role="img" aria-label="23% da base com email recebe campanhas"><i></i></div>
-      <div class="legend"><span>Recebem hoje: cerca de 3.400</span><span>Base com email: mais de 15.000</span></div>
+      <h3>2 em cada 3 pessoas com a tag newsletter já recebem as campanhas</h3>
+      <div class="bar" role="img" aria-label="3.423 de 5.094 contactos com a tag newsletter recebem campanhas"><i></i></div>
+      <div class="legend"><span>Recebem hoje: 3.423</span><span>Com a tag newsletter: 5.094</span></div>
+      <div class="steps2">
+        <div><b>O passo seguinte</b>Cerca de 1.450 pessoas têm a tag newsletter e ficam fora dos envios por um filtro do GHL que temos de confirmar. Somadas às que já recebem, chegamos perto das 5.000. As outras 220 cancelaram ou têm o email com falhas.</div>
+        <div><b>Depois</b>Mais de 10.000 contactos com email não têm a tag newsletter. São a fase seguinte, por degraus e a começar pelos perfis com mais probabilidade de abrir.</div>
+      </div>
     </div>
     <div class="opps">
       <div class="opp c-laranja"><div class="num">1.000</div><h3>O perfil CEO de Beleza</h3><p>Faturam mais de 1.500 € por mês e não são alunas. Mais de metade não recebia nada. O primeiro envio só para elas (10/12) abriu acima da média.</p><span class="pill">prioridade 1</span></div>
