@@ -89,12 +89,6 @@ section{padding:var(--sp-8) 0 0}
 .callout strong{color:var(--ns-amarelo)}
 
 
-.focus{margin-top:var(--sp-5);background:var(--ns-amarelo);color:var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-5)}
-.focus h3{font-size:26px;margin-bottom:var(--sp-2)}
-.focus p{max-width:70ch}
-.fsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-top:var(--sp-3)}
-.fsteps div{border-top:1.5px solid var(--ns-preto);padding-top:var(--sp-2);font-size:15px}
-.fsteps b{display:block;font-family:var(--font-serif);font-size:22px;margin-bottom:4px}
 
 .score{background:transparent;color:var(--ns-preto);border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-5);margin-bottom:var(--sp-4)}
 .score h3{font-size:26px;margin-bottom:var(--sp-4);max-width:30ch}
@@ -178,25 +172,27 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 .owner{font:700 12px/1 var(--font-sans);letter-spacing:.06em;text-transform:uppercase}
 
 /* PLANO */
-.plan-band{background:var(--ns-preto);color:var(--ns-branco);border-radius:var(--r-card);padding:var(--sp-6) var(--sp-5);margin-top:var(--sp-8)}
-.plan-band h2{color:var(--ns-branco)}
-.months{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3);margin-top:var(--sp-5)}
-.month{border-radius:var(--r-card);padding:var(--sp-4);display:flex;flex-direction:column;gap:var(--sp-3)}
-.month.m1{background:var(--ns-azul);color:var(--ns-branco)}
-.month.m2{background:var(--ns-verde);color:var(--ns-branco)}
-.month.m3{background:var(--ns-lilas);color:var(--ns-preto)}
-.month .mname{font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1}
-.month .theme{font-family:var(--font-sans);font-weight:700;font-size:17px;line-height:1.25}
-.block{border-top:1.5px solid currentColor;padding-top:var(--sp-2)}
-.block .bl{font:700 11px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin-bottom:var(--sp-2)}
-.block ul{margin:0;padding-left:18px}
-.block li{font-size:14px;margin-bottom:6px}
-.goals{margin-top:var(--sp-5);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-3)}
-.goal{background:var(--ns-branco);color:var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-4)}
+.tl-legend{font-size:14px;display:flex;align-items:center;gap:8px;margin-top:var(--sp-4)}
+.tl-legend i{width:12px;height:12px;border-radius:50%;background:var(--ns-laranja);display:inline-block}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-4);position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:11px;border-top:2px solid var(--ns-preto)}
+.tstep{position:relative;display:flex;flex-direction:column;gap:var(--sp-3)}
+.tdot{width:24px;height:24px;border-radius:50%;border:2px solid var(--ns-preto);position:relative;z-index:1}
+.t1 .tdot{background:var(--ns-azul)}.t2 .tdot{background:var(--ns-amarelo)}.t3 .tdot{background:var(--ns-lilas)}
+.tmonth{font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1}
+.ttheme{font-family:var(--font-sans);font-weight:700;font-size:17px;line-height:1.25;min-height:2.5em}
+.tg{border-top:1px solid rgba(13,13,13,.25);padding-top:var(--sp-2)}
+.tl-l{font:700 11px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:var(--sp-2)}
+.tg ul{margin:0;padding-left:18px}
+.tg li{font-size:14px;margin-bottom:6px}
+.tg li.pri::marker{color:var(--ns-laranja)}
+.tg li.pri{font-weight:700}
+.goals{margin-top:var(--sp-6);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-3)}
+.goal{background:transparent;color:var(--ns-preto);border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-4)}
 .goal .from{font-size:13px;margin-bottom:6px}
 .goal .to{font-family:var(--font-serif);font-weight:700;font-size:34px;line-height:1;margin-bottom:var(--sp-2)}
 .goal p{font-size:14px;margin:0}
-.goals-note{font-size:14px;font-style:italic;margin-top:var(--sp-3);color:var(--ns-branco)}
+.goals-note{font-size:14px;font-style:italic;margin-top:var(--sp-3)}
 
 .needs{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3)}
 .need{background:var(--ns-amarelo);border-radius:var(--r-card);padding:var(--sp-4)}
@@ -215,7 +211,8 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
   .funnel,  .reqs{grid-template-columns:1fr}
   .srow{grid-template-columns:repeat(2,1fr)}
   .opps,.needs{grid-template-columns:repeat(2,1fr)}
-  .months{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr}
+  .tl::before{display:none}
 }
 @media (max-width:640px){
   .wrap{padding:0 var(--sp-3)}
@@ -224,7 +221,6 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
   .hero-top{margin-bottom:var(--sp-6)}
     .big{font-size:48px}
   .card{padding:var(--sp-4)}
-  .plan-band{padding:var(--sp-5) var(--sp-3)}
   .lead{font-size:17px}
 }
 </style>
@@ -421,73 +417,67 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
     </div>
   </section>
 
-  <div id="plano" class="plan-band">
+  <section id="plano">
     <p class="eyebrow">06 · Plano para o 1.º trimestre de 2027</p>
-    <h2>Janeiro a março: chegar às pessoas certas e transformar cliques em conversas</h2>
-    <p class="lead">Cada mês tem um foco: o que vamos pôr a funcionar em automático, que campanhas e testes fazemos, e a que públicos chegamos.</p>
+    <h2>Janeiro a março: recuperar quem já esteve perto de comprar</h2>
+    <p class="lead">Os automatismos do trimestre vão para quem já disse sim uma vez: ex-alunas, quem pediu reunião e não comprou, quem faltou e quem recebeu proposta. As campanhas continuam a alargar a base.</p>
+    <p class="tl-legend"><i></i>Fio do trimestre: quem pediu reunião e não comprou</p>
 
-    <div class="months">
-      <article class="month m1">
-        <div class="mname">Janeiro</div>
-        <div class="theme">Arrumar a casa e abrir a ponte para a mentoria</div>
-        <div class="block"><div class="bl">Automatismos</div><ul>
-          <li>Reativação das ex-alunas do CSD para a mentoria, aos 3 e aos 6 meses depois do curso</li>
-          <li>Pontuação completa: respostas ao email, reinscrição no desafio e perda de pontos para quem deixou de interagir</li>
+    <div class="tl">
+      <article class="tstep t1">
+        <div class="tdot"></div>
+        <div class="tmonth">Janeiro</div>
+        <div class="ttheme">Perceber o que falha e reativar as ex-alunas</div>
+        <div class="tg"><div class="tl-l">Automatismos</div><ul>
+          <li class="pri">Rever o que recebe quem falta à reunião e o flow de remarcação. As 3 reuniões marcadas a partir do email falharam e nenhuma voltou a ser marcada.</li>
+          <li>Reativação das ex-alunas do CSD para a mentoria, na janela dos 3 aos 6 meses depois do curso, quando cai a reunião de upsell.</li>
+          <li>Rever o seguimento de quem falta à reunião de upsell do CSD, que na primeira análise estava construído mas desligado.</li>
         </ul></div>
-        <div class="block"><div class="bl">Campanhas e testes</div><ul>
+        <div class="tg"><div class="tl-l">Campanhas e testes</div><ul>
           <li>Pergunta da faturação num clique, à base inteira</li>
           <li>Podcast e vlogs de mentoria como prova social em vídeo</li>
-          <li>Teste de subject em todos os envios de domingo: pergunta contra história</li>
+          <li>Teste de subject aos domingos: pergunta contra história</li>
         </ul></div>
-        <div class="block"><div class="bl">Públicos e base</div><ul>
-          <li>Tags de alunas revistas e alunas fora dos envios a receber</li>
+        <div class="tg"><div class="tl-l">Públicos e base</div><ul>
+          <li class="pri">Separar quem pediu reunião por data do pedido e por faturação</li>
           <li>Perfil CEO com envios próprios, duas vezes por mês</li>
         </ul></div>
       </article>
-      <article class="month m2">
-        <div class="mname">Fevereiro</div>
-        <div class="theme">Voltar a falar com quem já levantou a mão</div>
-        <div class="block"><div class="bl">Automatismos</div><ul>
-          <li>Seguimento de quem pediu reunião e não comprou: perguntar o que travou e mostrar o próximo passo</li>
-          <li>Qualificação automática: a resposta da faturação muda o segmento e o conteúdo que a pessoa recebe</li>
+      <article class="tstep t2">
+        <div class="tdot"></div>
+        <div class="tmonth">Fevereiro</div>
+        <div class="ttheme">Voltar a falar com quem levantou a mão</div>
+        <div class="tg"><div class="tl-l">Automatismos</div><ul>
+          <li class="pri">Seguimento de quem pediu reunião e não comprou: uma sequência curta sobre o que costuma travar a decisão (o tempo, o dinheiro, o medo de não conseguir aplicar), com alunas que hesitaram e avançaram.</li>
+          <li>Seguimento da proposta: na primeira análise a cadência fechava em 48 horas, curta para uma decisão de 900 € que muitas vezes passa pela família.</li>
         </ul></div>
-        <div class="block"><div class="bl">Campanhas e testes</div><ul>
+        <div class="tg"><div class="tl-l">Campanhas e testes</div><ul>
           <li>"O que usamos com as alunas": uma ferramenta útil por mês, pedida pelo WhatsApp</li>
           <li>Teste de destino: WhatsApp com pedido concreto contra aula no YouTube</li>
         </ul></div>
-        <div class="block"><div class="bl">Públicos e base</div><ul>
+        <div class="tg"><div class="tl-l">Públicos e base</div><ul>
           <li>Entrada em degraus do perfil CEO que ainda não recebe</li>
-          <li>Quem pediu reunião nos últimos 12 meses passa a receber</li>
           <li>Casos de alunas para quem está a crescer (500 € a 1.500 €)</li>
         </ul></div>
       </article>
-      <article class="month m3">
-        <div class="mname">Março</div>
-        <div class="theme">Preparar a época alta e a turma seguinte</div>
-        <div class="block"><div class="bl">Automatismos</div><ul>
-          <li>Seguimento de quem visita a página do CSD, com a página nova no ar</li>
-          <li>Reengajamento de quem nunca abre, antes de alargar mais a base</li>
+      <article class="tstep t3">
+        <div class="tdot"></div>
+        <div class="tmonth">Março</div>
+        <div class="ttheme">Preparar a época alta e a turma seguinte</div>
+        <div class="tg"><div class="tl-l">Automatismos</div><ul>
+          <li class="pri">Convite para voltar a falar, no fim do seguimento: pelo WhatsApp, com a equipa a ligar no próprio dia.</li>
+          <li>Acolhimento das compras do CSD e da mentoria, que na primeira análise era uma única mensagem de WhatsApp, com o certificado como momento de pedir testemunho.</li>
+          <li>Reengajamento das cerca de 1.450 pessoas da newsletter que nunca abriram.</li>
         </ul></div>
-        <div class="block"><div class="bl">Campanhas e testes</div><ul>
+        <div class="tg"><div class="tl-l">Campanhas e testes</div><ul>
           <li>Organizar a agenda e a equipa antes do verão</li>
           <li>Turma seguinte do CSD com a data real de fecho, para quem já mostrou interesse</li>
         </ul></div>
-        <div class="block"><div class="bl">Públicos e base</div><ul>
-          <li>Primeiros lotes da base antiga, se a reputação o permitir</li>
+        <div class="tg"><div class="tl-l">Públicos e base</div><ul>
+          <li>Primeiros lotes da base sem tag newsletter, se a reputação o permitir</li>
           <li>Perfil CEO: convite para a conversa com a equipa</li>
         </ul></div>
       </article>
-    </div>
-
-    <div class="focus">
-      <p class="eyebrow">Público prioritário do trimestre</p>
-      <h3>Recuperar quem pediu reunião e não comprou</h3>
-      <p>São mais de 4.000 pessoas que já quiseram falar com a equipa. As que recebem campanhas (cerca de 1.400) leem a mesma newsletter que todas as outras. Propomos dar-lhes um percurso próprio, ao longo dos três meses.</p>
-      <div class="fsteps">
-        <div><b>Janeiro</b>Separar por quando pediram a reunião e pela faturação. Começar pelas mais recentes e por quem fatura mais de 500 € por mês.</div>
-        <div><b>Fevereiro</b>Uma sequência curta sobre o que costuma travar a decisão (o tempo, o dinheiro, o medo de não conseguir aplicar), com alunas que hesitaram e avançaram.</div>
-        <div><b>Março</b>Um convite concreto para voltar a falar, pelo WhatsApp, com a equipa a ligar no próprio dia.</div>
-      </div>
     </div>
 
     <div class="goals">
@@ -497,7 +487,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
       <div class="goal"><div class="from">hoje: por amostra</div><div class="to">100%</div><p>das reuniões e vendas com a origem registada no pipeline</p></div>
     </div>
     <p class="goals-note">Metas propostas para validarmos juntas.</p>
-  </div>
+  </section>
 
   <section id="precisamos">
     <div class="sec-head">
