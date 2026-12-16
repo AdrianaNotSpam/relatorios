@@ -130,11 +130,11 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 .path li.ch-email{font-weight:700}
 
 /* APRENDIZAGENS */
-.learn{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-3)}
-.learn .item{display:flex;gap:var(--sp-3);align-items:flex-start;border-top:1.5px solid var(--ns-preto);padding-top:var(--sp-3)}
-.tag{flex:0 0 auto;font:700 12px/1 var(--font-sans);letter-spacing:.06em;text-transform:uppercase;border-radius:var(--r-pill);padding:6px 10px}
-.tag.sim{background:var(--ns-verde);color:var(--ns-branco)}
-.tag.nao{background:var(--ns-laranja);color:var(--ns-branco)}
+.learn{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-4);align-items:start}
+.lhead{font:800 13px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;border-radius:var(--r-pill);padding:8px 14px;display:inline-block;margin-bottom:var(--sp-3)}
+.l-sim .lhead{background:var(--ns-verde);color:var(--ns-branco)}
+.l-nao .lhead{background:var(--ns-laranja);color:var(--ns-branco)}
+.learn .item{border-top:1.5px solid var(--ns-preto);padding:var(--sp-3) 0}
 .learn h3{font-size:18px;margin-bottom:4px}
 .learn p{margin:0;font-size:15px}
 
@@ -343,13 +343,8 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
       <p>Cada envio testou alguma coisa: um destino, um tipo de pedido, um tema. É isto que levamos para 2027.</p>
     </div>
     <div class="learn">
-      <div class="item"><span class="tag sim">funciona</span><div><h3>Casos de alunas, no conteúdo</h3><p>A Joana e a Bárbara foram dos emails com mais cliques. Resultados concretos, com números, fazem clicar.</p></div></div>
-      <div class="item"><span class="tag sim">funciona</span><div><h3>Pedidos concretos, com contrapartida</h3><p>O diagnóstico de preço e o orçamento financeiro abriram conversas. Dar uma coisa útil leva a pessoa a dar o passo.</p></div></div>
-      <div class="item"><span class="tag sim">funciona</span><div><h3>Aulas no YouTube</h3><p>É o destino que mais clica. A aula sobre passar a formadora teve 12 cliques nos dois primeiros dias.</p></div></div>
-      <div class="item"><span class="tag sim">funciona</span><div><h3>Temas de dinheiro</h3><p>Lucro, preço e faturação abrem acima da média. São as perguntas que a base tem na cabeça.</p></div></div>
-      <div class="item"><span class="tag nao">não funciona</span><div><h3>Casos de alunas no subject</h3><p>Quando o subject anuncia a aluna, a abertura cai: a Bárbara (15/11) foi a mais baixa de novembro, com 29%. O que abre é o resultado ou a ideia que contraria uma crença ("aumentou 6€ e não perdeu uma única cliente"). O caso fica para dentro do email.</p></div></div>
-      <div class="item"><span class="tag nao">não funciona</span><div><h3>Botões genéricos</h3><p>"Fala connosco" sem um motivo concreto quase não teve cliques. O WhatsApp funciona quando há um pedido claro.</p></div></div>
-      <div class="item"><span class="tag nao">não funciona</span><div><h3>Eventos onde a leitora não esteve</h3><p>Os bastidores do encontro de outubro tiveram mais cancelamentos. Quem não foi não se reviu.</p></div></div>
+      <div class="lcol l-sim"><div class="lhead">Funciona</div><div class="item"><h3>Casos de alunas, no conteúdo</h3><p>A Joana e a Bárbara foram dos emails com mais cliques. Resultados concretos, com números, fazem clicar.</p></div><div class="item"><h3>Pedidos concretos, com contrapartida</h3><p>O diagnóstico de preço e o orçamento financeiro abriram conversas. Dar uma coisa útil leva a pessoa a dar o passo.</p></div><div class="item"><h3>Aulas no YouTube</h3><p>É o destino que mais clica. A aula sobre passar a formadora teve 12 cliques nos dois primeiros dias.</p></div><div class="item"><h3>Temas de dinheiro</h3><p>Lucro, preço e faturação abrem acima da média. São as perguntas que a base tem na cabeça.</p></div></div>
+      <div class="lcol l-nao"><div class="lhead">Não funciona</div><div class="item"><h3>Casos de alunas no subject</h3><p>Quando o subject anuncia a aluna, a abertura cai: a Bárbara (15/11) foi a mais baixa de novembro, com 29%. O que abre é o resultado ou a ideia que contraria uma crença ("aumentou 6€ e não perdeu uma única cliente"). O caso fica para dentro do email.</p></div><div class="item"><h3>Botões genéricos</h3><p>"Fala connosco" sem um motivo concreto quase não teve cliques. O WhatsApp funciona quando há um pedido claro.</p></div><div class="item"><h3>Eventos onde a leitora não esteve</h3><p>Os bastidores do encontro de outubro tiveram mais cancelamentos. Quem não foi não se reviu.</p></div></div>
     </div>
   </section>
 
