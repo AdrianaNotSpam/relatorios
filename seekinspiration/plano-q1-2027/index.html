@@ -89,8 +89,23 @@ section{padding:var(--sp-8) 0 0}
 .callout strong{color:var(--ns-amarelo)}
 
 
+/* PEDIDOS */
+.funnel.f5{grid-template-columns:repeat(5,1fr)}
+.funnel.f5 .step:nth-child(5){background:var(--ns-laranja);color:var(--ns-branco)}
+h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
+.reqs{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-2) var(--sp-3)}
+.req{display:grid;grid-template-columns:110px 1fr;gap:6px var(--sp-3);align-items:start;border-top:1.5px solid var(--ns-preto);padding:var(--sp-3) 0}
+.rq-who{font-family:var(--font-sans);font-weight:800;font-size:17px}
+.rq-what{font-size:14px;line-height:1.45}
+.rq-what b{display:block;font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.req .st{grid-column:2;justify-self:start;border-radius:var(--r-pill);padding:4px 10px;font:700 12px/1.2 var(--font-body)}
+.st-sem{background:var(--ns-laranja);color:var(--ns-branco)}
+.st-parada{background:var(--ns-lilas);color:var(--ns-preto)}
+.st-falta{background:var(--ns-amarelo);color:var(--ns-preto)}
+.st-aberta{border:1.5px solid var(--ns-preto)}
+
 /* PERCURSOS */
-.legend-ch{display:flex;flex-wrap:wrap;gap:var(--sp-3);margin:var(--sp-5) 0 var(--sp-3);font-size:14px}
+.legend-ch{display:flex;flex-wrap:wrap;gap:var(--sp-3);margin:0 0 var(--sp-3);font-size:14px}
 .legend-ch span{display:inline-flex;align-items:center;gap:8px}
 .dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:1.5px solid var(--ns-preto)}
 .dot.ch-email{background:var(--ns-amarelo)}
@@ -177,14 +192,15 @@ section{padding:var(--sp-8) 0 0}
 
 @media (max-width:960px){
   .g4,.goals{grid-template-columns:repeat(2,1fr)}
-  .funnel{grid-template-columns:repeat(2,1fr)}
+  .funnel,.funnel.f5{grid-template-columns:repeat(2,1fr)}
+  .reqs{grid-template-columns:1fr}
   .opps,.needs{grid-template-columns:repeat(2,1fr)}
   .months{grid-template-columns:1fr}
 }
 @media (max-width:640px){
   .wrap{padding:0 var(--sp-3)}
   section{padding-top:var(--sp-7)}
-  .g4,.g3,.g2,.goals,.funnel,.paths,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
+  .g4,.g3,.g2,.goals,.funnel,.funnel.f5,.paths,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
   .hero-top{margin-bottom:var(--sp-6)}
     .big{font-size:48px}
   .card{padding:var(--sp-4)}
@@ -251,15 +267,32 @@ section{padding:var(--sp-8) 0 0}
     <div class="sec-head">
       <p class="eyebrow">02 · O email nas vendas</p>
       <h2>Já conseguimos ver onde o email entra no caminho de cada pessoa</h2>
-      <p>Desde novembro, cada clique fica registado no contacto e soma pontos. Isso permite cruzar o email com as conversas, as reuniões e as vendas, pessoa a pessoa. A leitura é honesta: hoje o email acompanha sobretudo quem já está a decidir. Ainda raramente é o primeiro passo.</p>
+      <p>Desde novembro, cada clique fica registado no contacto e soma pontos. Isso permite cruzar o email com as conversas, as reuniões e as vendas, pessoa a pessoa. O email já abre conversas. O que ainda se perde está no que acontece a seguir.</p>
     </div>
-    <div class="funnel">
+    <div class="funnel f5">
       <div class="step"><div class="num">150+</div><div class="lbl">Cliques</div><p>Nos emails e nos links do WhatsApp e do YouTube, de setembro a meados de dezembro.</p></div>
-      <div class="step"><div class="num">14</div><div class="lbl">Pedidos concretos</div><p>6 pedidos de diagnóstico de preço (25/10) e 8 cliques para pedir o orçamento financeiro pelo WhatsApp (06/12).</p></div>
-      <div class="step"><div class="num">4</div><div class="lbl">Percursos com o email</div><p>Pessoas em processo comercial que clicaram num email pelo caminho.</p></div>
-      <div class="step"><div class="num">1</div><div class="lbl">Aberto pelo email</div><p>A única em que o clique no email veio antes de tudo o resto, no mesmo dia.</p></div>
+      <div class="step"><div class="num">11</div><div class="lbl">Conversas abertas pelo email</div><p>6 pedidos de diagnóstico de preço por resposta ao email (25/10) e 5 pedidos do orçamento financeiro pelo WhatsApp (06/12).</p></div>
+      <div class="step"><div class="num">7</div><div class="lbl">Com resposta da equipa</div><p>Os 5 do WhatsApp foram respondidos no dia seguinte. Das 6 respostas ao email, só 2 tiveram resposta.</p></div>
+      <div class="step"><div class="num">3</div><div class="lbl">Reuniões marcadas</div><p>Todas a partir de pedidos feitos no email.</p></div>
+      <div class="step"><div class="num">0</div><div class="lbl">Reuniões realizadas</div><p>As 3 pessoas faltaram. Duas pediram para remarcar.</p></div>
     </div>
 
+    <h3 class="sub">As 11 conversas, uma a uma</h3>
+    <div class="reqs">
+      <div class="req"><div class="rq-who">Diana S.</div><div class="rq-what"><b>Diagnóstico · 13/11</b>Responde ao email: cobra 15 € e quer aumentar. Volta ao desafio dois dias depois, a equipa liga e marca reunião.</div><span class="st st-falta">reunião marcada, faltou</span></div>
+      <div class="req"><div class="rq-who">Diana D.</div><div class="rq-what"><b>Diagnóstico · 26/10</b>Envia serviço e preço. A Sara responde a propor reunião e ela aceita a 31/10. A reunião nunca chegou a ser marcada.</div><span class="st st-parada">aceitou reunião, ficou por marcar</span></div>
+      <div class="req"><div class="rq-who">Liliana S.</div><div class="rq-what"><b>Diagnóstico · 25/10</b>Conta o negócio e os preços. A Sara responde com uma pergunta, ela responde a 30/10 e a conversa para aí.</div><span class="st st-parada">respondida, parou</span></div>
+      <div class="req"><div class="rq-who">Maria Cristina</div><div class="rq-what"><b>Diagnóstico · 25/10</b>Envia a tabela de preços das massagens e do laser.</div><span class="st st-sem">sem resposta</span></div>
+      <div class="req"><div class="rq-who">Marta C.</div><div class="rq-what"><b>Diagnóstico · 26/10</b>Aluna do CSD (turma 18). Envia o serviço que mais faz e o preço.</div><span class="st st-sem">sem resposta</span></div>
+      <div class="req"><div class="rq-who">Andreia</div><div class="rq-what"><b>Diagnóstico · 25/10 e orçamento · 07/12</b>O diagnóstico ficou sem resposta. Em dezembro pede o orçamento: recebe o ficheiro e três chamadas, sem reunião.</div><span class="st st-parada">contactada, sem reunião</span></div>
+      <div class="req"><div class="rq-who">Beatriz</div><div class="rq-what"><b>Orçamento · 06/12</b>Recebe o ficheiro, a equipa liga e marca reunião para 09/12.</div><span class="st st-falta">reunião marcada, faltou</span></div>
+      <div class="req"><div class="rq-who">Marina</div><div class="rq-what"><b>Orçamento · 07/12</b>Recebe o ficheiro, a equipa liga e marca reunião para 10/12. Pede para remarcar no dia seguinte.</div><span class="st st-falta">faltou, quer remarcar</span></div>
+      <div class="req"><div class="rq-who">Joana P.</div><div class="rq-what"><b>Orçamento · 06/12</b>Aluna da turma 30. Pede o ficheiro e diz que quer focar-se na formação. Recebe o ficheiro.</div><span class="st st-aberta">sinal de mentoria por trabalhar</span></div>
+      <div class="req"><div class="rq-who">Margarida</div><div class="rq-what"><b>Orçamento · 09/12</b>Ex-aluna com o CSD cancelado. Recebe o ficheiro e a proposta de renovação a 400 €.</div><span class="st st-aberta">proposta enviada, sem resposta</span></div>
+    </div>
+    <p class="note">Houve 8 cliques no botão do orçamento e 5 mensagens enviadas: 3 pessoas abriram o WhatsApp e não chegaram a escrever. A Andreia aparece nos dois pedidos, por isso são 11 pedidos de 10 pessoas.</p>
+
+    <h3 class="sub">Quatro percursos, do primeiro contacto ao fim</h3>
     <div class="legend-ch">
       <span><i class="dot ch-email"></i>Email</span>
       <span><i class="dot ch-outro"></i>Instagram, anúncios, desafio</span>
@@ -271,10 +304,11 @@ section{padding:var(--sp-8) 0 0}
       <article class="path">
         <header><div class="who">Diana</div><span class="pill">o email abriu a porta</span></header>
         <ol>
+          <li class="ch-email"><b>13/11</b>Responde ao email do diagnóstico: cobra 15 € e quer aumentar</li>
           <li class="ch-email"><b>15/11</b>Clica no email "estava pronta para desistir da estética" (o caso da Bárbara), que levava ao Instagram</li>
           <li class="ch-outro"><b>15/11</b>Na mesma noite, volta a inscrever-se no desafio a partir do Instagram</li>
           <li class="ch-equipa"><b>16/11</b>A equipa liga e marca reunião para 19/11</li>
-          <li class="ch-fim"><b>19/11</b>Pede para remarcar e a conversa fica parada</li>
+          <li class="ch-fim"><b>19/11</b>Falta à reunião (estava no hospital com o bebé) e a conversa fica parada</li>
         </ol>
       </article>
       <article class="path">
@@ -307,7 +341,7 @@ section{padding:var(--sp-8) 0 0}
       </article>
     </div>
     <p class="note">Também houve vendas e reuniões neste período em que o email não teve papel: chegaram pelo Instagram, pelos anúncios ou pelo evento de novembro. Não as contamos aqui, mesmo quando o pipeline as regista com origem no email.</p>
-    <div class="callout"><p>Hoje o email aquece e acompanha quem já está em conversa. <strong>O objetivo do próximo trimestre é que seja ele a abrir a conversa</strong>: um pedido concreto, um clique, e a equipa a entrar logo a seguir.</p></div>
+    <div class="callout"><p>O email já abre conversas: 11 em dois envios, só com um pedido concreto. <strong>O que se perde está a seguir</strong>: 4 das 6 respostas ao email ficaram sem resposta, uma pessoa aceitou reunião e ninguém a marcou, e as 3 reuniões marcadas falharam. Quando o pedido chega pelo WhatsApp, a equipa responde no dia seguinte. É esse o modelo a seguir.</p></div>
   </section>
 
   <section id="aprendemos">
@@ -356,10 +390,10 @@ section{padding:var(--sp-8) 0 0}
     <div class="attn">
       <div class="a"><h3>A página do CSD está desatualizada</h3><p>Promete aulas ao vivo, e o curso é gravado. Enquanto não houver página nova, mandamos os cliques de venda para o WhatsApp.</p><span class="owner">Equipa SEEK</span></div>
       <div class="a"><h3>Quem clica precisa de seguimento</h3><p>Até novembro, a maior parte de quem clicou nunca foi contactada. Agora o clique cria tarefa para a equipa comercial. Falta garantir que todas são trabalhadas.</p><span class="owner">Equipa SEEK + notSPAM.studio</span></div>
-      <div class="a"><h3>As respostas aos emails precisam de dono</h3><p>As respostas só se veem dentro do GHL. Alguém tem de as acompanhar, para nenhuma ficar sem resposta.</p><span class="owner">Equipa SEEK</span></div>
+      <div class="a"><h3>As respostas aos emails precisam de dono</h3><p>Das 6 pessoas que responderam ao email do diagnóstico, 4 ficaram sem resposta e uma aceitou reunião que nunca foi marcada. As respostas precisam de alguém que as veja todos os dias.</p><span class="owner">Equipa SEEK</span></div>
       <div class="a"><h3>As tags de alunas e o filtro da newsletter</h3><p>Há alunas e contactos da newsletter que deviam receber e não recebem. Revemos as tags e o filtro juntas.</p><span class="owner">notSPAM.studio + equipa SEEK</span></div>
       <div class="a"><h3>Reuniões pedidas fora do perfil</h3><p>Uma parte grande dos pedidos de reunião vem de quem fatura menos de 500 €. A pergunta da faturação ajuda a filtrar antes.</p><span class="owner">notSPAM.studio</span></div>
-      <div class="a"><h3>Faltas às reuniões</h3><p>Já houve quem viesse do email, marcasse e faltasse. Um lembrete automático antes da reunião reduz as faltas.</p><span class="owner">Equipa SEEK + notSPAM.studio</span></div>
+      <div class="a"><h3>Faltas às reuniões</h3><p>As 3 reuniões marcadas a partir dos pedidos do email falharam, mesmo com o lembrete no próprio dia. Vale testar a confirmação na véspera e marcar mais perto do pedido.</p><span class="owner">Equipa SEEK + notSPAM.studio</span></div>
     </div>
   </section>
 
