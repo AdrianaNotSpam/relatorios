@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CASA DA LAURA · Balanço e plano para o 1.º trimestre de 2027 · notSPAM.studio</title>
+<link rel="icon" href="/assets/favicon.png">
+<style>
+@font-face{font-family:"Rockwell Nova";src:url("/fonts/RockwellNova-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Neulis Sans";src:url("/fonts/NeulisSans-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Neulis Sans";src:url("/fonts/NeulisSans-SemiBold.otf") format("opentype");font-weight:600;font-display:swap}
+@font-face{font-family:"Neulis Sans";src:url("/fonts/NeulisSans-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"Neulis Sans";src:url("/fonts/NeulisSans-ExtraBold.otf") format("opentype");font-weight:800;font-display:swap}
+@font-face{font-family:"Arimo";src:url("/fonts/Arimo-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Arimo";src:url("/fonts/Arimo-Italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Arimo";src:url("/fonts/Arimo-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+
+:root{
+  --ns-laranja:#e14c22; --ns-azul:#4f67b1; --ns-verde:#0c5952; --ns-lilas:#bf90c6;
+  --ns-amarelo:#d7d55c; --ns-branco:#e6e6e6; --ns-preto:#0d0d0d;
+  --font-serif:"Rockwell Nova",Georgia,serif;
+  --font-sans:"Neulis Sans",system-ui,sans-serif;
+  --font-body:"Arimo",system-ui,sans-serif;
+  --sp-1:4px;--sp-2:8px;--sp-3:16px;--sp-4:24px;--sp-5:32px;--sp-6:48px;--sp-7:64px;--sp-8:96px;
+  --r-soft:8px;--r-card:16px;--r-pill:999px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ns-branco);color:var(--ns-preto);font-family:var(--font-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+p{margin:0 0 1em;max-width:64ch}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--sp-4)}
+.eyebrow{font-family:var(--font-sans);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 var(--sp-3)}
+h1{font-family:var(--font-serif);font-weight:700;font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.02em;margin:0 0 var(--sp-4)}
+h2{font-family:var(--font-sans);font-weight:800;font-size:clamp(28px,3.6vw,44px);line-height:1.05;letter-spacing:-.01em;margin:0 0 var(--sp-3)}
+h3{font-family:var(--font-sans);font-weight:700;font-size:22px;line-height:1.15;margin:0 0 var(--sp-2)}
+.lead{font-size:19px;line-height:1.5;max-width:60ch}
+.pill{display:inline-block;border-radius:var(--r-pill);padding:6px 14px;font:700 13px/1.2 var(--font-body);border:1.5px solid currentColor;white-space:nowrap}
+.pill--solid{background:var(--ns-preto);color:var(--ns-branco);border-color:var(--ns-preto)}
+
+/* HERO */
+.hero{background:var(--ns-verde);color:var(--ns-branco);position:relative;overflow:hidden;border-radius:0 0 var(--r-card) var(--r-card)}
+.hero .wrap{position:relative;z-index:1;padding-top:var(--sp-5);padding-bottom:var(--sp-7)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:var(--sp-3);margin-bottom:var(--sp-7)}
+.hero-top img{height:34px;width:auto}
+.hero-top .pill{color:var(--ns-branco)}
+.hero .lead{color:var(--ns-branco)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-top:var(--sp-5)}
+.hero-meta .pill{color:var(--ns-branco)}
+.toc{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-top:var(--sp-4)}
+.toc a{color:var(--ns-preto);background:var(--ns-branco);text-decoration:none;border-radius:var(--r-pill);padding:6px 14px;font:700 13px/1.2 var(--font-body)}
+.toc a:hover{background:var(--ns-amarelo)}
+
+section{padding:var(--sp-8) 0 0}
+.sec-head{margin-bottom:var(--sp-5)}
+.sec-head p{font-size:18px}
+
+/* CONCLUSÕES */
+.grid{display:grid;gap:var(--sp-3)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{border-radius:var(--r-card);padding:var(--sp-5)}
+.c-azul{background:var(--ns-azul);color:var(--ns-branco)}
+.c-verde{background:var(--ns-verde);color:var(--ns-branco)}
+.c-lilas{background:var(--ns-lilas);color:var(--ns-preto)}
+.c-amarelo{background:var(--ns-amarelo);color:var(--ns-preto)}
+.c-laranja{background:var(--ns-laranja);color:var(--ns-branco)}
+.c-preto{background:var(--ns-preto);color:var(--ns-branco)}
+.c-linha{background:transparent;border:1.5px solid var(--ns-preto)}
+.big{font-family:var(--font-serif);font-weight:700;font-size:56px;line-height:1;margin:0 0 var(--sp-3);letter-spacing:-.02em}
+.card p{margin:0;font-size:15px}
+.card h3{margin-bottom:var(--sp-2)}
+
+/* FUNIL */
+.funnel{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-radius:var(--r-card);overflow:hidden}
+.step{padding:var(--sp-5) var(--sp-4);position:relative}
+.step:nth-child(1){background:var(--ns-verde);color:var(--ns-branco)}
+.step:nth-child(2){background:var(--ns-azul);color:var(--ns-branco)}
+.step:nth-child(3){background:var(--ns-lilas);color:var(--ns-preto)}
+.step:nth-child(4){background:var(--ns-amarelo);color:var(--ns-preto)}
+.step .num{font-family:var(--font-serif);font-weight:700;font-size:48px;line-height:1;margin-bottom:var(--sp-2)}
+.step .lbl{font-family:var(--font-sans);font-weight:700;font-size:16px;margin-bottom:var(--sp-2)}
+.step p{font-size:14px;margin:0}
+.note{font-size:14px;font-style:italic;margin-top:var(--sp-3);max-width:80ch}
+.callout{margin-top:var(--sp-4);background:var(--ns-preto);color:var(--ns-branco);border-radius:var(--r-card);padding:var(--sp-5)}
+.callout p{margin:0;font-size:18px;max-width:none}
+.callout strong{color:var(--ns-amarelo)}
+
+
+
+.score{background:transparent;color:var(--ns-preto);border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-5);margin-bottom:var(--sp-4)}
+.score h3{font-size:26px;margin-bottom:var(--sp-4);max-width:30ch}
+.srow{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-3);margin-bottom:var(--sp-4)}
+.srow div{border-top:1.5px solid var(--ns-preto);padding-top:var(--sp-2);font-size:14px}
+.srow span{display:block;font-family:var(--font-serif);font-weight:700;font-size:48px;line-height:1;margin-bottom:6px}
+.score ul{margin:0 0 var(--sp-3);padding-left:20px}
+.score li{margin-bottom:8px;font-size:15px;max-width:80ch}
+.snext{font-size:17px;font-weight:700;max-width:70ch}
+.snote{font-size:13px;font-style:italic;margin:0}
+
+/* PEDIDOS */
+h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
+.reqs{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-2) var(--sp-3)}
+.req{display:grid;grid-template-columns:110px 1fr;gap:6px var(--sp-3);align-items:start;border-top:1.5px solid var(--ns-preto);padding:var(--sp-3) 0}
+.rq-who{font-family:var(--font-sans);font-weight:800;font-size:17px}
+.rq-what{font-size:14px;line-height:1.45}
+.rq-what b{display:block;font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.req .st{grid-column:2;justify-self:start;border-radius:var(--r-pill);padding:4px 10px;font:700 12px/1.2 var(--font-body)}
+.st-sem{background:var(--ns-laranja);color:var(--ns-branco)}
+.st-parada{background:var(--ns-lilas);color:var(--ns-preto)}
+.st-falta{background:var(--ns-amarelo);color:var(--ns-preto)}
+.st-aberta{border:1.5px solid var(--ns-preto)}
+
+.why{margin-top:var(--sp-4);background:var(--ns-lilas);border-radius:var(--r-card);padding:var(--sp-4)}
+.why p{margin:0;max-width:none;font-size:16px}
+
+/* PERCURSOS */
+.legend-ch{display:flex;flex-wrap:wrap;gap:var(--sp-3);margin:0 0 var(--sp-3);font-size:14px}
+.legend-ch span{display:inline-flex;align-items:center;gap:8px}
+.dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:1.5px solid var(--ns-preto)}
+.dot.ch-email{background:var(--ns-amarelo)}
+.dot.ch-outro{background:var(--ns-lilas)}
+.dot.ch-equipa{background:var(--ns-branco)}
+.dot.ch-fim{background:var(--ns-preto)}
+.paths{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-3)}
+.path{border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-4)}
+.path header{display:flex;justify-content:space-between;align-items:center;gap:var(--sp-2);flex-wrap:wrap;margin-bottom:var(--sp-3)}
+.path .who{font-family:var(--font-sans);font-weight:800;font-size:22px}
+.path .pill{font-size:12px;padding:4px 10px}
+.path ol{list-style:none;margin:0;padding:0;position:relative}
+.path ol::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:1.5px;background:var(--ns-preto)}
+.path li{position:relative;padding:0 0 var(--sp-3) 34px;font-size:15px;line-height:1.4}
+.path li:last-child{padding-bottom:0}
+.path li::before{content:"";position:absolute;left:1px;top:3px;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--ns-preto);background:var(--ns-branco)}
+.path li.ch-email::before{background:var(--ns-amarelo)}
+.path li.ch-outro::before{background:var(--ns-lilas)}
+.path li.ch-fim::before{background:var(--ns-preto)}
+.path li b{display:block;font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.path li.ch-email{font-weight:700}
+
+/* APRENDIZAGENS */
+.learn{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-4);align-items:start}
+.lhead{font:800 13px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;border-radius:var(--r-pill);padding:8px 14px;display:inline-block;margin-bottom:var(--sp-3)}
+.l-sim .lhead{background:var(--ns-verde);color:var(--ns-branco)}
+.l-nao .lhead{background:var(--ns-laranja);color:var(--ns-branco)}
+.learn .item{border-top:1.5px solid var(--ns-preto);padding:var(--sp-3) 0}
+.learn h3{font-size:18px;margin-bottom:4px}
+.learn p{margin:0;font-size:15px}
+
+/* BASE */
+.reach{background:var(--ns-verde);color:var(--ns-branco);border-radius:var(--r-card);padding:var(--sp-5)}
+.reach .bar{height:28px;border-radius:var(--r-pill);background:rgba(230,230,230,.18);overflow:hidden;margin:var(--sp-3) 0 var(--sp-2)}
+.reach .bar i{display:block;height:100%;width:67%;background:var(--ns-amarelo);border-radius:var(--r-pill)}
+.reach .legend{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--sp-2);font-size:14px}
+.reach h3{font-size:24px}
+.reach .bar3{display:flex}
+.reach .bar3 i{border-radius:0}
+.reach .bar3 i.b2{background:var(--ns-branco)}
+.reach .bar3 i.b3{background:rgba(230,230,230,.5)}
+.reach .legend3{justify-content:flex-start;gap:var(--sp-2) var(--sp-4)}
+.reach .legend3 span:last-child{margin-left:auto}
+.reach .legend3 em{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ns-amarelo);margin-right:6px;vertical-align:middle}
+.reach .legend3 em.b2{background:var(--ns-branco)}
+.reach .legend3 em.b3{background:rgba(230,230,230,.5)}
+.reach .reachnote{font-size:14px;margin:var(--sp-2) 0 0;opacity:.85;max-width:none}
+.steps2{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-4);margin-top:var(--sp-4);border-top:1px solid rgba(230,230,230,.4);padding-top:var(--sp-3);font-size:15px}
+.steps2 b{display:block;font-family:var(--font-sans);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.opps{margin-top:var(--sp-3);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3)}
+.opp{border-radius:var(--r-card);padding:var(--sp-4);display:flex;flex-direction:column}
+.opp .num{font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1;margin-bottom:var(--sp-2)}
+.opp h3{font-size:18px}
+.opp p{font-size:14px;margin:0 0 var(--sp-3)}
+.opp .pill{align-self:flex-start}
+.opp .acao{margin-top:auto;font-size:14px;margin-bottom:var(--sp-2)}
+.opp .acao b{font-weight:700}
+
+/* ATENÇÃO */
+.attn{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-3)}
+.attn .a{background:#fff0;border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-4)}
+.attn .a h3{font-size:18px;margin-bottom:6px}
+.attn .a p{font-size:15px;margin:0 0 var(--sp-2)}
+.owner{font:700 12px/1 var(--font-sans);letter-spacing:.06em;text-transform:uppercase}
+
+/* PLANO */
+.plan-head{background:var(--ns-lilas);color:var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-6) var(--sp-5)}
+.plan-head .lead{margin:0}
+.tl-legend{font-size:14px;display:flex;align-items:center;gap:8px;margin-top:var(--sp-4)}
+.tl-legend i{width:12px;height:12px;border-radius:50%;background:var(--ns-laranja);display:inline-block}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-5);margin-top:var(--sp-4);position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:11px;border-top:2px solid var(--ns-preto)}
+.tstep{position:relative;display:flex;flex-direction:column;gap:var(--sp-3)}
+.tdot{width:24px;height:24px;border-radius:50%;border:2px solid var(--ns-preto);position:relative;z-index:1}
+.t1 .tdot{background:var(--ns-azul)}.t2 .tdot{background:var(--ns-amarelo)}.t3 .tdot{background:var(--ns-lilas)}
+.tmonth{font-family:var(--font-serif);font-weight:700;font-size:40px;line-height:1}
+.ttheme{font-family:var(--font-sans);font-weight:700;font-size:17px;line-height:1.25;min-height:2.5em}
+.tg{border-top:1px solid rgba(13,13,13,.25);padding-top:var(--sp-2)}
+.tl-l{font:700 11px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:var(--sp-2)}
+.tg ul{margin:0;padding-left:18px}
+.tg li{font-size:14px;margin-bottom:6px}
+.tg li.pri::marker{color:var(--ns-laranja)}
+.tg li strong{display:block;font-family:var(--font-sans);font-size:15px}
+.tg li em{display:block;font-style:normal;opacity:.75;margin-top:2px}
+.goals{margin-top:var(--sp-6);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-3)}
+.goal{background:transparent;color:var(--ns-preto);border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-4)}
+.goal .from{font-size:13px;margin-bottom:6px}
+.goal .to{font-family:var(--font-serif);font-weight:700;font-size:34px;line-height:1;margin-bottom:var(--sp-2)}
+.goal p{font-size:14px;margin:0}
+.goals-note{font-size:14px;font-style:italic;margin-top:var(--sp-3)}
+
+.needs{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3)}
+.need{background:var(--ns-amarelo);border-radius:var(--r-card);padding:var(--sp-4)}
+.need h3{font-size:17px;margin-bottom:6px}
+.need p{font-size:14px;margin:0}
+
+.closing{margin-top:var(--sp-8);background:var(--ns-azul);color:var(--ns-branco);border-radius:var(--r-card) var(--r-card) 0 0;padding:var(--sp-7) 0 var(--sp-5);position:relative;overflow:hidden}
+.closing .wrap{position:relative;z-index:1}
+.closing h2{max-width:22ch}
+.footer-rule{display:flex;justify-content:space-between;gap:var(--sp-3);border-top:1px solid rgba(230,230,230,.6);margin-top:var(--sp-6);padding-top:var(--sp-3);font-size:14px}
+.footer-rule img{height:22px;width:auto}
+
+@media (max-width:960px){
+  .g4,.goals{grid-template-columns:repeat(2,1fr)}
+  .funnel,  .reqs{grid-template-columns:1fr}
+  .srow{grid-template-columns:repeat(2,1fr)}
+  .opps,.needs{grid-template-columns:repeat(2,1fr)}
+  .tl{grid-template-columns:1fr}
+  .plan-head{padding:var(--sp-5) var(--sp-3)}
+  .tl::before{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 var(--sp-3)}
+  section{padding-top:var(--sp-7)}
+  .g4,.g3,.g2,.goals,.funnel,.funnel.f5,.paths,.steps2,.fsteps,.opps,.needs,.learn,.attn{grid-template-columns:1fr}
+  .hero-top{margin-bottom:var(--sp-6)}
+    .big{font-size:48px}
+  .card{padding:var(--sp-4)}
+  .lead{font-size:17px}
+}
+
+/* EVOLUÇÃO */
+.evo-wrap{overflow-x:auto;border:1.5px solid var(--ns-preto);border-radius:var(--r-card)}
+.evo{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+.evo th,.evo td{padding:10px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid rgba(13,13,13,.15)}
+.evo thead th{font:700 12px/1 var(--font-sans);letter-spacing:.06em;text-transform:uppercase;background:var(--ns-preto);color:var(--ns-branco)}
+.evo tbody th{text-align:left;font-family:var(--font-sans);font-weight:700}
+.evo tbody tr:last-child th,.evo tbody tr:last-child td{border-bottom:0}
+.evo td.hi{background:var(--ns-amarelo);font-weight:700}
+.ms{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-3)}
+.ms .m{border-top:1.5px solid var(--ns-preto);padding-top:var(--sp-3)}
+.ms .m b{display:block;font:700 12px/1 var(--font-sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:var(--sp-2)}
+.ms .m h3{font-size:19px;margin-bottom:6px}
+.ms .m p{font-size:15px;margin:0}
+.funnel .num{font-size:44px}
+@media (max-width:960px){.ms{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.ms{grid-template-columns:1fr}.srow span{font-size:40px}}
+</style>
+
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <img src="/assets/logo-notspam-branco.png" alt="notSPAM.studio">
+      <span class="pill">18 de dezembro de 2026</span>
+    </div>
+    <p class="eyebrow">CASA DA LAURA · email marketing</p>
+    <h1>O que construímos e<br>para onde vamos</h1>
+    <p class="lead">O balanço de abril a dezembro e o plano para o primeiro trimestre de 2027. O que cresceu, o que a Black Friday nos ensinou, o que encontrámos na base de clientes e o que vamos pôr a funcionar a seguir.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="balanco">
+    <div class="sec-head">
+      <p class="eyebrow">01 · O balanço</p>
+      <h2>A conta cresceu sem perder a base</h2>
+      <p>Começámos em abril com 4 automatismos e uma base acabada de migrar do Brevo. Hoje, a conta tem cinco vezes mais subscritores, 16 automatismos e mais de 2.600 encomendas atribuídas ao email.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card c-azul">
+        <div class="big">5x</div>
+        <h3>Mais subscritores</h3>
+        <p>De 4.197 em abril para cerca de 20.400 em novembro. O pop-up passou de 832 registos por mês para 3.705, e converte hoje 2,42% de quem o vê.</p>
+      </div>
+      <div class="card c-verde">
+        <div class="big">16</div>
+        <h3>Automatismos ativos</h3>
+        <p>Eram 4 em abril. Hoje cobrem a entrada na base, o abandono do site, do carrinho e do checkout, o pagamento por Multibanco e a confirmação da encomenda. O welcome é o que mais vende nos dois mercados.</p>
+      </div>
+      <div class="card c-amarelo">
+        <div class="big">2.636</div>
+        <h3>Encomendas atribuídas ao email</h3>
+        <p>De abril a novembro, segundo o Klaviyo. Fora da Black Friday, são cerca de 250 por mês. No GA4, mais conservador, o email soma 58.319 € desde junho.</p>
+      </div>
+      <div class="card c-lilas">
+        <div class="big">&gt;99%</div>
+        <h3>Entrega, todos os meses</h3>
+        <p>Os envios passaram de 10.563 em abril para 191.017 em novembro. A entrega nunca desceu dos 99% e o cancelamento ficou sempre entre 0,40% e 0,63%.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Mês a mês</h3>
+    <div class="evo-wrap">
+      <table class="evo">
+        <thead><tr><th></th><th>abr</th><th>mai</th><th>jun</th><th>jul</th><th>ago</th><th>set</th><th>out</th><th>nov</th></tr></thead>
+        <tbody>
+          <tr><th>Subscritores</th><td>4.197</td><td>6.235</td><td>6.583</td><td>8.437</td><td>11.701</td><td>12.392</td><td>≈15.589</td><td>≈20.384</td></tr>
+          <tr><th>Automatismos ativos</th><td>4</td><td>4</td><td>4</td><td>10</td><td>13</td><td>13</td><td>15</td><td>16</td></tr>
+          <tr><th>Registos no pop-up</th><td>832</td><td>1.172</td><td>1.274</td><td>1.520</td><td>2.192</td><td>1.535</td><td>2.251</td><td>3.705</td></tr>
+          <tr><th>Envios</th><td>10.563</td><td>22.595</td><td>42.624</td><td>54.804</td><td>71.450</td><td>57.385</td><td>38.970</td><td>191.017</td></tr>
+          <tr><th>Abertura</th><td>51,84%</td><td>48,88%</td><td>43,54%</td><td>37,60%</td><td>36,75%</td><td>37,88%</td><td>41,78%</td><td>37,65%</td></tr>
+          <tr><th>Clique</th><td>6,44%</td><td>6,18%</td><td>4,31%</td><td>3,94%</td><td>4,24%</td><td>4,10%</td><td>6,06%</td><td>3,95%</td></tr>
+          <tr><th>Encomendas (Klaviyo)</th><td>187</td><td>275</td><td>255</td><td>325</td><td>301</td><td>164</td><td>242</td><td>887</td></tr>
+          <tr><th>Receita (GA4)</th><td>·</td><td>·</td><td>3.276 €</td><td>6.321 €</td><td>10.678 €</td><td>4.624 €</td><td>4.822 €</td><td>28.598 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">A abertura desceu de abril para julho porque a base cresceu e entraram os automatismos de abandono, que abrem menos por natureza. Nos automatismos que já existiam, a abertura manteve-se. A receita no GA4 só existe desde junho, depois de corrigida a ligação do checkout.</p>
+
+    <h3 class="sub">O que mudou em cada fase</h3>
+    <div class="ms">
+      <div class="m"><b>abril e maio</b><h3>Arranque</h3><p>Migração do Brevo, um mês só com automatismos para aquecer o domínio e entrada dos 1.950 contactos mais ativos da plataforma anterior. A campanha "Com Alma Portuguesa" fixou o tom da marca.</p></div>
+      <div class="m"><b>junho e julho</b><h3>Medir bem e completar o funil</h3><p>Corrigimos a ligação do checkout que escondia as vendas do email no GA4. Os automatismos passaram de 4 para 10: carrinho abandonado, abandono de produto e lembrete de pagamento, em Portugal e Espanha. O teste ao pop-up inverteu três meses de queda.</p></div>
+      <div class="m"><b>agosto e setembro</b><h3>Cuidar de quem compra e limpar a base</h3><p>Entraram a confirmação da encomenda, em Portugal e Espanha, e o sunset, que retira com cuidado quem deixou de abrir. A base fria abria mas não comprava (1 encomenda em 5.353 contactos) e saiu. Os assuntos do carrinho abandonado passaram a ser testados.</p></div>
+      <div class="m"><b>outubro</b><h3>Mudança para a Shopify</h3><p>Todos os automatismos refeitos e validados envio a envio na loja nova, sem perder o welcome nem o checkout abandonado durante a transição.</p></div>
+      <div class="m"><b>novembro</b><h3>Black Friday com lista VIP</h3><p>Lista de antecipação com 2.906 inscritos. Criámos os automatismos da Black Friday: a confirmação da inscrição na lista VIP e o envio do cashback a cada cliente. Entrou também o convite de permissão, o automatismo que pede autorização a quem comprou sem subscrever, aos compradores antigos e a cada compra nova.</p></div>
+      <div class="m"><b>dezembro</b><h3>Cashback e recompra</h3><p>Os 385 vouchers trouxeram de volta quem comprou na Black Friday. Desde o fim de novembro, as campanhas já falam com quem comprou: o cashback, os lençóis de inverno para quem só comprou algodão, as toalhas para quem as comprou há mais de um ano. Os flows de segunda compra e o regresso aos 90 dias ficam ativos este mês.</p></div>
+    </div>
+  </section>
+
+  <section id="blackfriday">
+    <div class="sec-head">
+      <p class="eyebrow">02 · A Black Friday</p>
+      <h2>Cada email à lista VIP rendeu 13 vezes mais do que à base geral</h2>
+      <p>A lista VIP serviu para identificar com um mês de antecedência quem ia comprar e falar com essas pessoas de outra maneira. O cashback de dezembro fechou o ciclo.</p>
+    </div>
+    <div class="funnel">
+      <div class="step"><div class="num">2.906</div><div class="lbl">Inscritos na lista VIP</div><p>1.710 pelos formulários do site e 1.196 pelo botão dos emails de convite. 798 em Portugal e 2.113 em Espanha.</p></div>
+      <div class="step"><div class="num">12%</div><div class="lbl">Dos inscritos compraram</div><p>350 pessoas da lista fizeram 374 encomendas entre 26 e 30/11, com um valor médio de 114 €. Em Portugal compraram 15% dos inscritos, em Espanha 11%.</p></div>
+      <div class="step"><div class="num">62%</div><div class="lbl">Da receita das campanhas</div><p>26.763 € vieram dos envios à lista, que foram só 11% dos emails de campanha de novembro. Só a abertura, a 26/11 à noite, fez 149 encomendas.</p></div>
+      <div class="step"><div class="num">1,91 €</div><div class="lbl">Por email enviado à lista</div><p>Contra 0,14 € na base geral, de 26 a 30/11. O clique foi de 9,99% na lista e 1,92% na base geral.</p></div>
+    </div>
+    <p class="note">Parte da diferença vem de quem se inscreve: quem entra numa lista destas já quer comprar. É precisamente esse o objetivo da lista: saber antes quem vai comprar e tratá-lo de forma diferente.</p>
+
+    <div class="score">
+      <p class="eyebrow">Dezembro · o cashback</p>
+      <h3>O saldo da Black Friday trouxe de volta quem tinha acabado de comprar</h3>
+      <div class="srow">
+        <div><span>385</span>vouchers emitidos a 01 e 02/12, num total de 2.349 €</div>
+        <div><span>43</span>encomendas com o código, no valor de 2.364 €</div>
+        <div><span>13%</span>de quem recebeu o voucher voltou a comprar em dezembro (50 pessoas)</div>
+        <div><span>65%</span>de abertura no email "últimos dias", com 17% a 22% de clique</div>
+      </div>
+      <p class="snext" style="max-width:none">Cada voucher valia, em média, 6 €. Quem o usou fez encomendas de 55 € (em média).</p>
+      <p class="snext" style="max-width:none;font-weight:400">As 43 pessoas que usaram o código já tinham gasto, em média, 172 € na Black Friday. Com a compra do cashback, cada uma deixou cerca de 250 € na loja em duas compras.</p>
+    </div>
+
+    <div class="callout"><p>A Black Friday mostrou que a lista VIP funciona e que <strong>quem já comprou responde quando lhe damos um motivo</strong>. É esta a lógica que levamos para 2027: menos comunicação igual para todos, mais comunicação para quem está mais perto de comprar.</p></div>
+  </section>
+
+  <section id="aprendemos">
+    <div class="sec-head">
+      <p class="eyebrow">03 · O que aprendemos</p>
+      <h2>Nove meses de testes</h2>
+      <p>Cada campanha e cada automatismo testou alguma coisa: um assunto, um momento, um público. É isto que levamos para o próximo trimestre.</p>
+    </div>
+    <div class="learn">
+      <div class="lcol l-sim"><div class="lhead">Funciona</div>
+        <div class="item"><h3>Cama e lençóis</h3><p>É o tema que mais vende. "Lençóis verão", em maio, converteu 8,5% em Espanha e 7,8% em Portugal, com 55% a 58% de abertura, os números mais altos da conta.</p></div>
+        <div class="item"><h3>O banho como ritual</h3><p>Em maio, o banho contado como ritual converteu 7,7% em Espanha e 6,0% em Portugal. Quando voltou em agosto com ângulo promocional, desceu para 3,2% e 2,5%.</p></div>
+        <div class="item"><h3>O tema da estação, na altura certa</h3><p>As mantas em setembro e o edredão de inverno a 5/11 (perto de 6% de clique nos dois mercados, 15 encomendas) foram os emails com mais interesse fora das promoções.</p></div>
+        <div class="item"><h3>Assuntos concretos e imediatos</h3><p>"Boa notícia: os portes já são grátis" abriu 60% e "Es el momento de cambiar las sábanas" 58%. Os assuntos abstratos de marca ficam nos 33% a 36%.</p></div>
+        <div class="item"><h3>Listas de antecipação</h3><p>A lista VIP converteu a intenção em compra e permitiu falar menos com quem não queria a Black Friday: 109 pessoas escolheram ficar de fora em vez de cancelar.</p></div>
+        <div class="item"><h3>Testar o pop-up</h3><p>Depois do teste A/B de julho, a conversão do pop-up subiu de 0,90% para 1,41% em Espanha e de 1,37% para 1,95% em Portugal, com menos visitas ao site.</p></div>
+        <div class="item"><h3>A voz da casa</h3><p>"Com Alma Portuguesa", em formato de carta, mostrou o registo certo: próximo, com origem e sem pressa de vender.</p></div>
+      </div>
+      <div class="lcol l-nao"><div class="lhead">Não funciona</div>
+        <div class="item"><h3>Construir a campanha à volta do desconto</h3><p>Nas promoções de agosto, comparadas com as campanhas sem promoção de julho, a abertura desceu só cerca de 4 pontos, mas o clique caiu de 4,5% para 2,7% em Portugal e de 5,2% para 3,6% em Espanha. A base abre na mesma, o desconto sozinho não a faz clicar.</p></div>
+        <div class="item"><h3>Repetir um tema de atualidade</h3><p>O Mundial rendeu bem por envio, mas os três envios de junho trouxeram 45 dos 136 cancelamentos do mês. O tema foi parado em julho.</p></div>
+        <div class="item"><h3>Temas de nicho para a base inteira</h3><p>Os filhos a estudar fora deram 0 encomendas em 6.314 envios em Portugal, contra 9 encomendas e 958 € em Espanha. Em Portugal, um nicho entra como ângulo dentro de uma campanha maior.</p></div>
+        <div class="item"><h3>Pedir várias vezes o mesmo</h3><p>O terceiro convite para a lista VIP, a 17/11, teve 1% de clique. Numa lista de época, chegam dois convites a quem ainda não respondeu, e depois só o aviso de prazo.</p></div>
+        <div class="item"><h3>Insistir na base fria</h3><p>A campanha de reativação de julho chegou a 5.353 contactos parados há muito. Abriram 33%, mas fizeram 1 encomenda.</p></div>
+        
+        <div class="item"><h3>A pergunta do pop-up</h3><p>81% respondem "Quarto". Uma pergunta em que quase toda a gente responde o mesmo não nos ajuda a falar de forma diferente com cada pessoa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="base">
+    <div class="sec-head">
+      <p class="eyebrow">04 · O que encontrámos na base</p>
+      <h2>Uma base de clientes, não de curiosos</h2>
+      <p>Analisámos os 49.016 contactos com email a 04/12. Ao contrário da maioria das marcas, 60% já compraram. O problema não é atrair: é poder voltar a falar com quem já comprou.</p>
+    </div>
+    <div class="reach">
+      <h3>18.224 subscritos e 10.030 clientes já convidados a voltar</h3>
+      <div class="bar bar3" role="img" aria-label="De 50.995 contactos com email: 18.224 subscritos, 10.030 convidados que não aceitaram, 9.772 por convidar"><i style="width:35.7%"></i><i class="b2" style="width:19.7%"></i><i class="b3" style="width:19.2%"></i></div>
+      <div class="legend legend3"><span><em></em>Subscritos: 18.224</span><span><em class="b2"></em>Convidados que não aceitaram: 10.030</span><span><em class="b3"></em>Por convidar: 9.772</span><span>Contactos com email hoje: 50.995</span></div>
+      <p class="reachnote">Os restantes 12.969 cancelaram a subscrição, saíram por inatividade ou têm o email inválido.</p>
+      <div class="steps2">
+        <div><b>Porque é que é assim</b>Quando a conta do Klaviyo arrancou, em abril, entraram só os 1.950 contactos mais ativos da plataforma anterior. Os restantes clientes da loja antiga ficaram suprimidos, para não pagar desde o primeiro dia por contactos parados há muito, com a ideia de os trazer aos poucos. Entretanto a base cresceu depressa pelo pop-up e essa entrada ficou travada. Mais tarde percebemos que quem comprava na loja também não estava a entrar com permissão de email.</div>
+        <div><b>O que já estamos a fazer</b>Desde 13/11, um convite pede autorização aos clientes antigos, em lotes diários e a começar por quem comprou há menos tempo. Já chegou a 10.550 pessoas e 453 aceitaram (cerca de 4%). Os clientes dos últimos 12 meses já foram todos convidados. Faltam 9.772, dos quais 6.604 com a última compra há mais de 2 anos. Quem compra hoje sem subscrever recebe o mesmo convite depois da entrega: chegou a 1.115 compradores desde novembro e 99 aceitaram (9%).</div>
+      </div>
+    </div>
+    <div class="opps">
+      <div class="opp c-laranja"><div class="num">6.128</div><h3>Clientes que já compraram 2 ou mais vezes</h3><p>São 21% dos compradores e valem 46% da receita histórica da loja. Só 38% deles podem receber campanhas.</p><p class="acao"><b>Ação:</b> campanhas segmentadas</p><span class="pill">prioridade 1</span></div>
+      <div class="opp c-azul"><div class="num">1.981</div><h3>Primeira compra recente, e abrem</h3><p>O público da segunda compra. Um em cada quatro clientes volta a comprar, em duas vagas: 26% nos primeiros 34 dias e 22% entre os 6 e os 12 meses.</p><p class="acao"><b>Ação:</b> flow de recompra</p><span class="pill">prioridade 2</span></div>
+      <div class="opp c-verde"><div class="num">1.627</div><h3>Nunca compraram, mas clicaram</h3><p>Os leads mais quentes: 68% viram um produto no site nos últimos 90 dias. Precisam de confiança (avaliações, fabrico em Portugal, devoluções), não de desconto.</p><p class="acao"><b>Ação:</b> campanha segmentada com avaliações</p><span class="pill">prioridade 3</span></div>
+      <div class="opp c-amarelo"><div class="num">35% vs 15%</div><h3>Quem já comprou clica mais</h3><p>Clicaram 35% dos clientes recorrentes que recebem campanhas, contra 15% de quem nunca comprou. Faz sentido separar as campanhas por histórico de compra, além do mercado.</p><span class="pill pill--solid">a segmentar</span></div>
+      <div class="opp c-lilas"><div class="num">3.107</div><h3>Não abrem, mas andam na loja</h3><p>34% de quem recebe e não abre viu um produto no site nos últimos 90 dias. Não são inativos e não devem sair da base por não abrir.</p><span class="pill">a proteger</span></div>
+      <div class="opp c-linha"><div class="num">71%</div><h3>Espanha é a maior parte da base</h3><p>12.215 dos 18.158 subscritos são espanhóis. Espanha clica um pouco mais (21% contra 18%), e o calendário tem de contar com os Reis e as promoções de janeiro.</p><span class="pill">a considerar</span></div>
+    </div>
+  </section>
+
+  <section id="plano">
+    <div class="plan-head">
+    <p class="eyebrow">05 · Plano para o 1.º trimestre de 2027</p>
+    <h2>Janeiro a março: focar na relação e recompra</h2>
+    <p class="lead">Os automatismos de recompra, a segunda compra e o regresso aos 90 dias, arrancam já em dezembro. No trimestre, continuamos a trabalhar o que acontece depois da compra, e as campanhas passam a separar quem já comprou de quem ainda não comprou.</p>
+    </div>
+
+    <div class="tl">
+      <article class="tstep t1">
+        <div class="tdot"></div>
+        <div class="tmonth">Janeiro</div>
+        <div class="ttheme">Promoção de inverno e campanhas por histórico de compra</div>
+        <div class="tg"><div class="tl-l">Automatismos</div><ul>
+          <li class="pri"><strong>Pós-compra de relação</strong>Objetivo: cuidados com a peça conforme o que se comprou e a história da casa, sem vender em cada email.</li>
+          <li class="pri"><strong>Aniversário de compra</strong>Objetivo: um ano depois da primeira compra, perguntar como está a peça, sem oferta. Chega na segunda vaga de recompra, entre os 6 e os 12 meses.</li>
+          <li class="pri"><strong>Sunset revisto</strong>Objetivo: sair da base só quem não quer mesmo estar. Ninguém sai por não abrir se andou a ver produtos no site, e o último email deixa escolher receber menos.</li>
+        </ul></div>
+        <div class="tg"><div class="tl-l">Campanhas e testes</div><ul>
+          <li>Promoção de inverno, com os Reis em Espanha</li>
+          <li>Para quem nunca comprou mas clica: avaliações, fabrico em Portugal, devoluções e entrega</li>
+          <li>Para quem já comprou: mais da mesma família, como o segundo jogo de lençóis, e almofadas e fronhas para quem levou colchas ou edredões</li>
+        </ul></div>
+        <div class="tg"><div class="tl-l">Públicos e base</div><ul>
+          <li class="pri">Convite de permissão a continuar, dos compradores mais recentes para os mais antigos</li>
+        </ul></div>
+      </article>
+      <article class="tstep t2">
+        <div class="tdot"></div>
+        <div class="tmonth">Fevereiro</div>
+        <div class="ttheme">Falar de forma diferente com quem já é cliente</div>
+        <div class="tg"><div class="tl-l">Automatismos</div><ul>
+          <li class="pri"><strong>Abandonos para quem já comprou</strong>Objetivo: no carrinho e no checkout, uma versão mais curta para clientes, que já conhecem a marca e não precisam de prova social.</li>
+          <li class="pri"><strong>Gravar a família e a medida compradas</strong>Objetivo: em cada encomenda, guardar no perfil a família de produto, a medida da cama e a data. Não envia emails: alimenta a troca de estação, as campanhas de recompra e mostra só produtos na medida certa.</li>
+        </ul></div>
+        <div class="tg"><div class="tl-l">Campanhas e testes</div><ul>
+          <li>Banho, com o ângulo de ritual que converteu em maio</li>
+          <li>Para quem nunca comprou: como escolher a roupa de cama certa</li>
+          <li>Teste de assunto: concreto contra emocional, na mesma campanha</li>
+        </ul></div>
+        <div class="tg"><div class="tl-l">Públicos e base</div><ul>
+          <li>Welcome com um caminho próprio para quem já comprou</li>
+          <li>Pergunta nova no pop-up: a família de produto em vez do espaço da casa</li>
+        </ul></div>
+      </article>
+      <article class="tstep t3">
+        <div class="tdot"></div>
+        <div class="tmonth">Março</div>
+        <div class="ttheme">Troca de estação e primavera em casa</div>
+        <div class="tg"><div class="tl-l">Automatismos</div><ul>
+          <li class="pri"><strong>Troca de estação pela família comprada</strong>Objetivo: quem comprou flanela, coralina ou edredão no inverno recebe o algodão na primavera, e ao contrário em setembro.</li>
+          <li class="pri"><strong>Clicou várias vezes e não comprou</strong>Objetivo: a quem clica três vezes em 30 dias sem comprar, um email curto, só texto, da equipa de apoio a perguntar se pode ajudar a escolher, com o contacto direto. Sem desconto.</li>
+        </ul></div>
+        <div class="tg"><div class="tl-l">Campanhas e testes</div><ul>
+          <li>Primavera em casa</li>
+          <li>Dia do Pai e a preparação do Dia da Mãe</li>
+        </ul></div>
+        <div class="tg"><div class="tl-l">Públicos e base</div><ul>
+          <li>Clientes recorrentes: novidades de primavera antes de abrirem a todos</li>
+        </ul></div>
+      </article>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="closing">
+  <div class="wrap">
+    <p class="eyebrow">Próximo passo</p>
+    <h2>Validamos o plano hoje e arrancamos em janeiro.</h2>
+    <p>O calendário de janeiro segue para aprovação, como sempre, tudo de uma vez.</p>
+    <div class="footer-rule"><img src="/assets/logo-notspam-branco.png" alt="notSPAM.studio"><span>CASA DA LAURA · dezembro de 2026</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
