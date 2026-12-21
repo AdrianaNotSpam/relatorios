@@ -60,6 +60,7 @@ section{padding:var(--sp-8) 0 0}
 .grid{display:grid;gap:var(--sp-3)}
 .g4{grid-template-columns:repeat(4,1fr)}
 .g3{grid-template-columns:repeat(3,1fr)}
+br.dk{display:inline}@media (max-width:640px){br.dk{display:none}}
 .g2{grid-template-columns:repeat(2,1fr)}
 .card{border-radius:var(--r-card);padding:var(--sp-5)}
 .c-azul{background:var(--ns-azul);color:var(--ns-branco)}
@@ -254,6 +255,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
 .ms .m p{font-size:15px;margin:0}
 #vendas .ms .m{border:1.5px solid var(--ns-preto);border-radius:var(--r-card);padding:var(--sp-4)}
 #vendas .ms .m.promo{background:var(--ns-amarelo);border-color:var(--ns-amarelo)}
+#newsletter .ms{grid-template-columns:repeat(4,1fr)}@media (max-width:960px){#newsletter .ms{grid-template-columns:repeat(2,1fr)}}@media (max-width:640px){#newsletter .ms{grid-template-columns:1fr}}
 .funnel .num{font-size:44px}
 @media (max-width:960px){.ms{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.ms{grid-template-columns:1fr}.srow span{font-size:40px}}
@@ -418,7 +420,7 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
   <section id="vendas">
     <div class="sec-head">
       <p class="eyebrow">05 · Os momentos de venda em 2027</p>
-      <h2>Duas promoções no ano, para não tirar a força aos lançamentos</h2>
+      <h2>Duas promoções no ano, para não<br class="dk"> tirar a força aos lançamentos</h2>
       <p>Pediste-nos uma campanha como a da Black Friday todos os meses. O problema está no que isso ensina a quem está na lista. Se o IRC Estratégico estiver em promoção todos os meses, ninguém tem razão para comprar no lançamento: basta esperar pelo mês seguinte. O lançamento perde a urgência e a Black Friday deixa de ser especial.</p>
       <p>Há ainda o custo na lista. Os cerca de 15.000 contactos ativos são as mesmas pessoas todos os meses. Uma venda por mês faz com que abram menos e cancelem mais, e são essas pessoas que marcam as sessões de descoberta, de onde vêm os clientes dos serviços. Precisamos de equilíbrio entre as duas coisas: sessões marcadas todos os meses e vendas promocionais pontuais.</p>
       <p>Por isso propomos duas promoções no ano, cada uma com uma razão para existir: março, a seguir ao lançamento de fevereiro e com a entrega da Modelo 22 a aproximar-se, e a Black Friday.</p>
@@ -437,9 +439,14 @@ h3.sub{font-size:24px;margin:var(--sp-6) 0 var(--sp-3)}
   <section id="newsletter">
     <div class="sec-head">
       <p class="eyebrow">06 · Para debater: a newsletter dos clientes de acompanhamento</p>
-      <h2>Só arranca quando a informação de cada cliente estiver num só sítio</h2>
-      <p>Em junho fechámos o desenho: uma newsletter mensal com uma decisão fiscal e uma checklist, e um email trimestral com o ponto de situação de cada cliente. Desde então não saiu nenhuma edição. As seis edições de julho a dezembro continuam no quadro do Basecamp à espera do material técnico, e o email trimestral depende de informação sobre cada cliente que hoje não está registada num sítio que consigamos usar.</p>
-      <p>Querem dar informação aos clientes, e faz todo o sentido. Mas uma comunicação personalizada só é possível se essa informação for registada com regularidade e estiver centralizada. Hoje até o pipeline de vendas fica por atualizar (88 oportunidades paradas em "Reunião marcada"), e o acompanhamento de cada cliente pede ainda mais: o que se tratou em cada reunião, o que ficou pendente e a próxima oportunidade.</p>
+      <h2>Só arranca quando a informação de<br class="dk"> cada cliente estiver num só sítio</h2>
+      <p>Querem dar informação aos clientes, e faz todo o sentido. Mas uma comunicação personalizada só é possível se essa informação for registada com regularidade e estiver centralizada. O acompanhamento de cada cliente pede que fique registado o que se tratou em cada reunião, o que ficou pendente e a próxima oportunidade.</p>
+    </div>
+    <p class="eyebrow" style="margin-top:var(--sp-2)">O desenho que fechámos em junho</p>
+    <div class="grid g3" style="margin-bottom:var(--sp-5)">
+      <div class="card c-verde"><div class="big">1×</div><h3>Newsletter mensal</h3><p>Uma decisão fiscal por mês, com uma checklist para agir.</p></div>
+      <div class="card c-azul"><div class="big">4×</div><h3>Email trimestral</h3><p>O ponto de situação de cada cliente: o que se tratou, o que falta e a próxima oportunidade.</p></div>
+      <div class="card c-lilas"><div class="big">0</div><h3>Edições enviadas</h3><p>Desde junho não saiu nenhuma.</p></div>
     </div>
     <div class="ms">
       <div class="m"><b>onde</b><h3>Onde fica a informação de cada cliente?</h3><p>No ClickUp ou no GoHighLevel. Para o email se personalizar sozinho, tem de estar no perfil do cliente no GoHighLevel.</p></div>
